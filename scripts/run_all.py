@@ -43,7 +43,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--skip-fetch", action="store_true")
     parser.add_argument("--skip-report", action="store_true")
-    parser.add_argument("--stages", nargs="+", choices=["fetch", "regression", "model", "replay", "tests", "report"])
+    parser.add_argument("--stages", nargs="+", choices=["fetch", "regression", "model", "replay", "independent", "verify", "tests", "report"])
     args = parser.parse_args()
     (ROOT / "logs").mkdir(exist_ok=True)
     env = {"python": sys.version, "executable": sys.executable, "platform": platform.platform(), "start_utc": stamp(), "packages": {d.metadata["Name"]: d.version for d in importlib.metadata.distributions()}}
@@ -53,6 +53,8 @@ def main():
         "regression": [sys.executable, "scripts/regression.py", "--source", "data/source", "--output", "results/regression"],
         "model": [sys.executable, "scripts/model.py", "--output", "results/model"],
         "replay": [sys.executable, "scripts/replay.py", "--source", "data/source/main_regressions/gpt_answers_full.csv", "--output", "results/replay", "--config", "config/replay_config.json"],
+        "independent": [sys.executable, "scripts/independent_replay_audit.py", "--source", "data/source/main_regressions/gpt_answers_full.csv", "--replay-output", "results/replay", "--config", "config/replay_config.json", "--output", "results/independent"],
+        "verify": [sys.executable, "scripts/verify_results.py"],
         "tests": [sys.executable, "-m", "pytest", "-q", "tests"],
         "report": [sys.executable, "scripts/build_report.py"],
     }
