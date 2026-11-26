@@ -1,0 +1,130 @@
+[
+  {
+    "outcome": "Part2Tot",
+    "observations": 2848,
+    "clusters": 44,
+    "parameters": 35,
+    "rank": 35,
+    "residual_df": 2813,
+    "cluster_t_df": 43,
+    "small_sample_multiplier": 1.0356236410684614,
+    "HC1_df_factor": 1.012086740135087,
+    "cluster_factor": 1.0232558139534884,
+    "formula": "Part2Tot ~ GPTBase + GPTTutor + gpa_prev + factor(teacher) + factor(Session) + factor(Grader) + factor(Year)",
+    "factor_levels": {
+      "teacher": [
+        "teacher_1",
+        "teacher_10",
+        "teacher_11",
+        "teacher_12",
+        "teacher_13",
+        "teacher_14",
+        "teacher_15",
+        "teacher_16",
+        "teacher_17",
+        "teacher_18",
+        "teacher_19",
+        "teacher_2",
+        "teacher_4",
+        "teacher_5",
+        "teacher_6",
+        "teacher_7",
+        "teacher_8",
+        "teacher_9"
+      ],
+      "Session": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Grader": [
+        "1",
+        "1&2",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9&10"
+      ],
+      "Year": [
+        9,
+        10,
+        11
+      ]
+    },
+    "r_squared": 0.38943058448719625,
+    "adjusted_r_squared": 0.38205079062746095,
+    "outcome_scale": "0 to 1",
+    "GPA_scale": "previous GPA normalized 0 to 1",
+    "covariance_method": "(X'X)^-1 sum_g [(X_g'u_g)(X_g'u_g)'] (X'X)^-1 * G/(G-1) * (N-1)/(N-K)",
+    "inference": "Report t(G-1) CI/p separately from the original stargazer default standard-normal p (se supplied, p.auto=TRUE)."
+  },
+  {
+    "outcome": "Part3Tot",
+    "observations": 2848,
+    "clusters": 44,
+    "parameters": 35,
+    "rank": 35,
+    "residual_df": 2813,
+    "cluster_t_df": 43,
+    "small_sample_multiplier": 1.0356236410684614,
+    "HC1_df_factor": 1.012086740135087,
+    "cluster_factor": 1.0232558139534884,
+    "formula": "Part3Tot ~ GPTBase + GPTTutor + gpa_prev + factor(teacher) + factor(Session) + factor(Grader) + factor(Year)",
+    "factor_levels": {
+      "teacher": [
+        "teacher_1",
+        "teacher_10",
+        "teacher_11",
+        "teacher_12",
+        "teacher_13",
+        "teacher_14",
+        "teacher_15",
+        "teacher_16",
+        "teacher_17",
+        "teacher_18",
+        "teacher_19",
+        "teacher_2",
+        "teacher_4",
+        "teacher_5",
+        "teacher_6",
+        "teacher_7",
+        "teacher_8",
+        "teacher_9"
+      ],
+      "Session": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Grader": [
+        "1",
+        "1&2",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9&10"
+      ],
+      "Year": [
+        9,
+        10,
+        11
+      ]
+    },
+    "r_squared": 0.38603414361611144,
+    "adjusted_r_squared": 0.3786132978581832,
+    "outcome_scale": "0 to 1",
+    "GPA_scale": "previous GPA normalized 0 to 1",
+    "covariance_method": "(X'X)^-1 sum_g [(X_g'u_g)(X_g'u_g)'] (X'X)^-1 * G/(G-1) * (N-1)/(N-K)",
+    "inference": "Report t(G-1) CI/p separately from the original stargazer default standard-normal p (se supplied, p.auto=TRUE)."
+  }
+]

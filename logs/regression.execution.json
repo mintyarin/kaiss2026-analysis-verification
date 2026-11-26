@@ -1,0 +1,15 @@
+{
+  "name": "regression",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\.venv\\Scripts\\python.exe",
+    "scripts/regression.py",
+    "--source",
+    "data/source",
+    "--output",
+    "results/regression"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127",
+  "start_utc": "2026-11-26T23:30:14.083558+00:00",
+  "end_utc": "2026-11-26T23:30:16.811056+00:00",
+  "exit_code": 0
+}

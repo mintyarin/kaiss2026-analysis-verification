@@ -1,0 +1,13 @@
+{
+  "name": "fetch",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\.venv\\Scripts\\python.exe",
+    "scripts/fetch_sources.py",
+    "--output",
+    "data/source"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127",
+  "start_utc": "2026-11-26T23:30:13.053059+00:00",
+  "end_utc": "2026-11-26T23:30:14.080059+00:00",
+  "exit_code": 0
+}

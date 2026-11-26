@@ -1,0 +1,22 @@
+{
+  "questions": 57,
+  "responses_per_question": 10,
+  "responses": 570,
+  "correct": 290,
+  "errors": 280,
+  "logical": 237,
+  "arithmetic": 43,
+  "label_mapping": {
+    "correct": "correct",
+    "logical": "error",
+    "arithmetic": "error"
+  },
+  "conditional_error_given_other_error": 0.7246031746031746,
+  "conditional_error_given_other_correct": 0.26590038314176245,
+  "error_pair_numerator": 1826,
+  "error_pair_denominator": 2520,
+  "correct_pair_numerator": 694,
+  "correct_pair_denominator": 2610,
+  "pair_definition": "Ordered distinct response pairs within question; no temporal interpretation",
+  "source_sha256": "728858e1009b8719dd325993badc56e8363085e429316cb0ed04eaefdae3820b"
+}

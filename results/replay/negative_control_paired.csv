@@ -1,0 +1,3 @@
+condition_id,S,k,q,h,e,mislabel,negative_control,estimator,difference,repetitions,mean,sd,mcse,mc95_low,mc95_high
+10000,120,1,0.8,0.1,0,0,True,realized,audit_minus_rand,3000,-0.106333333333,7.8952182604,0.144146304588,-0.388854898831,0.176188232164
+10000,120,1,0.8,0.1,0,0,True,conditional,audit_minus_rand,3000,0.0213,6.23900563983,0.113908137511,-0.201955847068,0.244555847068

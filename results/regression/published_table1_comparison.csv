@@ -1,0 +1,7 @@
+source_location,outcome,term,paper_estimate,calculated_estimate,estimate_difference,paper_se,calculated_cluster_se,se_difference,matches_estimate_at_published_3_decimals,matches_se_at_published_3_decimals
+Bastani et al. (2025) published Table 1,Part2Tot,GPTBase,0.137,0.137017695657193,1.76956571933395e-05,0.031,0.0309848853750099,-1.51146249900876e-05,True,True
+Bastani et al. (2025) published Table 1,Part2Tot,GPTTutor,0.361,0.361280852686886,0.000280852686886102,0.032,0.0317286407389591,-0.000271359261040854,True,True
+Bastani et al. (2025) published Table 1,Part2Tot,gpa_prev,0.802,0.802265450215515,0.000265450215514496,0.076,0.0763014774134798,0.000301477413479828,True,True
+Bastani et al. (2025) published Table 1,Part3Tot,GPTBase,-0.054,-0.0543463376410346,-0.000346337641034582,0.022,0.0224384897188897,0.000438489718889747,True,True
+Bastani et al. (2025) published Table 1,Part3Tot,GPTTutor,-0.004,-0.00431775717392332,-0.000317757173923324,0.013,0.0133849836586442,0.00038498365864416,True,True
+Bastani et al. (2025) published Table 1,Part3Tot,gpa_prev,1.334,1.33420726338318,0.000207263383178891,0.069,0.0692048087028615,0.000204808702861464,True,True

@@ -1,0 +1,11 @@
+{
+  "name": "verify",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\.venv\\Scripts\\python.exe",
+    "scripts/verify_results.py"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127",
+  "start_utc": "2026-11-26T23:35:58.592820+00:00",
+  "end_utc": "2026-11-26T23:36:02.038318+00:00",
+  "exit_code": 0
+}

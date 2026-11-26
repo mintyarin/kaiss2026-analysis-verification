@@ -83,11 +83,16 @@ def main():
     for s in [120,300]:
         b=base[(base.S==s)&(base.estimator=='realized')].iloc[0]
         for key,old in zip(['Rand','Audit','Cost_plus'],originals[s]):
-            add('p1 요약 p2 표1 p3 Abstract',f'{s}슬롯 {key}',old,float(b[key]),newstatus,'새324 정책/난수; 원99 코드와 시드 미확보',f'새 설계 실현평균 {b[key]:.3f}로 교체; 원 재현 주장 금지')
+            location = 'p2 3.3 및 표1' if s==120 and key=='Rand' else ('p1 요약 p2 3.3 표1 p3 Abstract' if s==120 else 'p2 표1')
+            add(location,f'{s}슬롯 {key}',old,float(b[key]),newstatus,'새324 정책/난수; 원99 코드와 시드 미확보',f'새 설계 실현평균 {b[key]:.3f}로 교체; 원 재현 주장 금지')
+        add('p2 표1',f'{s}슬롯 Δ Cost+ - Rand',18.4 if s==120 else -19.8,float(b.Delta_Cost_minus_Rand),newstatus,'새324 같은 조건/반복의 짝지은 차이','새 Δ 점추정으로 교체')
         oldci='18.25~18.62' if s==120 else '-20.17~-19.42'
         add('p2 표1 주석',f'{s}슬롯 Cost+ - Rand MC95',oldci,f'{b.Delta_mc95_low:.6f}~{b.Delta_mc95_high:.6f}',newstatus,'짝지은 동일반복 차이; 원 난수공유 사양 미확보','새 MC 구간과 paired MCSE 보고')
         theory=280-.8*s*280/570+.1*s*290/570
         add('p2 표1 출처주',f'{s}슬롯 무작위 이론기댓값',238.95 if s==120 else 177.37,theory,mathstatus,'균등 비복원 검토; 원래 정오에만 개입','유지; MC 실현평균과 구별')
+        for estimator, original_mcse in [('realized',.107 if s==120 else .148),('conditional',.080 if s==120 else .098)]:
+            r=row(s,1,'rand',estimator)
+            add('p2 표1 출처주',f'{s}슬롯 {estimator} 이론 MCSE',original_mcse,float(r.theory_mcse),mathstatus,'유한모집단 보정 및 베르누이 개입 분산/3000','반올림 일치; 실현·조건부 구분 유지')
     cc=counts[counts.estimator=='realized'].iloc[0]
     add('p2 3.3','73/26 조건 개선/악화','73/26',f'{int(cc.mean_improvement)}/{int(cc.mean_worsening)} (270유효;54불가)',unknown,'원99 전체목록 미확보; 새324와 직접 대응 불가','원73/26 삭제; 새324 중188/82로 명시')
     nr=negative[negative.estimator=='realized'].iloc[0]
@@ -108,6 +113,7 @@ def main():
         ax.set(title=f'{s} total budget slots',ylim=(0,300),ylabel='Residual error equivalents out of 570')
         ax.grid(axis='y',alpha=.18)
     fig.suptitle('New 324-condition design: baseline realized outcomes')
+    fig.supxlabel('Error bars: 95% Monte Carlo intervals under fixed data and assumptions',fontsize=8)
     for ext in ['png','svg','pdf']:fig.savefig(figdir/f'replay_baseline.{ext}',dpi=180)
     plt.close(fig)
     fig,ax=plt.subplots(figsize=(9.3,4.3),constrained_layout=True)
@@ -136,6 +142,8 @@ def main():
     document.styles['Normal'].paragraph_format.space_after=Pt(6)
     document.styles['Normal'].paragraph_format.line_spacing=1.15
     document.styles['Title'].font.size=Pt(23)
+    for border in document.styles['Title'].element.findall('.//' + qn('w:pBdr')):
+        border.getparent().remove(border)
     document.styles['Heading 1'].font.size=Pt(16)
     document.styles['Heading 1'].font.color.rgb=RGBColor.from_string('214B60')
     document.core_properties.author='KAISS analysis verification'
@@ -201,14 +209,14 @@ def main():
     para('원래 오류에만 구제, 원래 정답에만 오개입을 적용한다. 성공 구제 뒤 오개입이나 중복 검토가 없다. 각 반복의 선택 오류/정답수·구제/피해수와 실현 잔존량·조건부 기대량을 저장한다. 비용은 잔존량에 더하지 않고 검토 예산에서 차감한다. 총사용슬롯·추가비용·고유개입수·미사용예산은 모든 조건별로 저장한다.')
     page()
     heading('계산오차와 독립 기대값 검산')
-    para('무작위 검토에서 선택 오류수 X는 Hypergeometric(N=570,E=280,S)이다. E[R]=280−qS(280/570)+hS(290/570). Var(X)=S p(1−p)(570−S)/569. 조건부 기대량의 분산은(q+h)²Var(X), 실현량 분산은 여기에 q(1−q)Sp+h(1−h)S(1−p)를 더한다. MCSE는 반복표준편차/√3000이며 MC95는 평균±1.959964MCSE이다.')
+    para('무작위 검토에서 선택 오류수 X는 Hypergeometric(N=570,E=280,S)이며 이 절의 p=280/570이다. E[R]=280−qS(280/570)+hS(290/570). Var(X)=S p(1−p)(570−S)/569. 조건부 기대량의 분산은(q+h)²Var(X), 실현량 분산은 여기에 q(1−q)Sp+h(1−h)S(1−p)를 더한다. MCSE는 반복표준편차/√3000이며 MC95는 평균±1.959964MCSE이다.')
     theoryrows=[]
     for s in [120,300]:
         for est in ['realized','conditional']:
             r=row(s,1,'rand',est)
             theoryrows.append([s,est,f'{r.theory_mean:.6f}',f'{r["mean"]:.6f}',f'{r.theory_mcse:.6f}',f'{r.mean_minus_theory_in_mcse:+.3f}'])
     table(['예산','계산방식','이론평균','실행평균','이론MCSE','편차/MCSE'],theoryrows)
-    para('원고의 무작위 실현평균238.70과177.1은 이론평균238.947368와177.368421와 다르지만, 원 시드·집계방식이 없어 그 차이 자체를 구현오류로 확정하지 않는다. 기대값에 정확히 맞추거나 원고에 가까워지도록 시드를 선택하지 않았다.')
+    para('원고의 무작위 보고평균238.70과177.1은 이론평균238.947368와177.368421와 다르지만, 원 시드·집계방식이 없어 그 차이 자체를 구현오류로 확정하지 않는다. 기대값에 정확히 맞추거나 원고에 가까워지도록 시드를 선택하지 않았다.')
     table(['예산','추가비용','정확 Audit 기대량','실현평균','조건부평균'],[[s,e,f'{exact[(exact.S==s)&(exact.e==e)&(exact.policy=="audit")].iloc[0].exact_residual_mean:.6f}',f'{row(s,e,"audit")["mean"]:.6f}',f'{row(s,e,"audit","conditional")["mean"]:.6f}'] for s in [120,300] for e in [0,1]])
     para('독립 Fraction 동적계획법으로 k1/e0·1/q.8/h.1/오표기0의 감사 오류문항수 분포와 미감사 오류수의 비정규화1차 모멘트를 계산했다. 감사·문항동률·문항내응답순서의 작은 경우 전수열거로 DP 자체를 검사했다. 무작위와 감사의 16개 비교에서 실현/조건부평균의 정확 기대값 대비 최대 절대편차는1.612MCSE다. 이는 전체 민감도 조건에 대한 정확기대값 검산으로 확대 해석하지 않는다.')
     table(['총예산','조건부 Rand.','조건부 Audit','조건부 Cost+','조건부 Δ MC95'],[[int(b.S),f'{b.Rand:.4f}',f'{b.Audit:.4f}',f'{b.Cost_plus:.4f}',f'{b.Delta_Cost_minus_Rand:+.4f} [{b.Delta_mc95_low:.4f}, {b.Delta_mc95_high:.4f}]'] for b in base[base.estimator=='conditional'].itertuples()])

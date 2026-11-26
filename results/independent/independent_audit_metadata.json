@@ -1,0 +1,12 @@
+{
+  "method": "Fraction DP probability and unnormalised high-pool first moment",
+  "scope": "S120/300 k1 e0/1 q.8 h.1 mislabel0 only",
+  "source_errors": 280,
+  "source_responses": 570,
+  "baseline_conditions": 4,
+  "comparisons": 16,
+  "cross_policy_tie_mean_equivalence": true,
+  "cross_policy_tie_variance_equivalence_claimed": false,
+  "adaptation_note": "Moment-DP idea reviewed from preserved 20261125 independent audit; newly written Fraction implementation and question-exhaustion enumeration",
+  "max_abs_residual_deviation_in_mcse": 1.6115082261063105
+}

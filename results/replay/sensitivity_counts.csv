@@ -1,0 +1,3 @@
+estimator,feasible_conditions,mean_improvement,mean_worsening,mean_equal,mc95_improvement,mc95_worsening,mc95_contains_zero
+conditional,270,188,82,0,187,82,1
+realized,270,188,82,0,187,82,1

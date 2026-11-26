@@ -1,0 +1,41 @@
+{
+  "raw_rows": 3255,
+  "raw_unique_students": 943,
+  "raw_unique_classes": 50,
+  "excluded_honors_rows": 356,
+  "excluded_missing_or_other_Honors_rows": 0,
+  "non_honors_rows": 2899,
+  "non_honors_students": 839,
+  "non_honors_classes": 44,
+  "complete_both_outcomes_rows": 2848,
+  "complete_both_outcomes_students": 825,
+  "complete_both_outcomes_classes": 44,
+  "excluded_for_missing_after_honors": 51,
+  "duplicate_full_rows_raw": 0,
+  "duplicate_student_session_keys_raw": 0,
+  "duplicate_student_session_keys_non_honors": 0,
+  "missing_key_values_raw": {
+    "Student ID": 0,
+    "Session": 0
+  },
+  "student_observation_count_distribution_non_honors": {
+    "1": 17,
+    "2": 70,
+    "3": 266,
+    "4": 486
+  },
+  "missing_by_model_column_non_honors": {
+    "Part2Tot": 0,
+    "Part3Tot": 0,
+    "Class": 0,
+    "GPTBase": 0,
+    "GPTTutor": 0,
+    "gpa_prev": 50,
+    "teacher": 0,
+    "Session": 0,
+    "Grader": 1,
+    "Year": 0
+  },
+  "maximum_treatment_arms_within_class": 1,
+  "interpretation": "One row is a student-session. Multiple sessions per student are repeated observations, not duplicates. Exclude Honors!=0; drop missing outcome or required covariate per model. No non-complier or survey-only exclusion is added to the main ITT model."
+}

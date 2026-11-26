@@ -1,0 +1,9 @@
+{
+  "report_docx": "docs\\2026-11-27_KAISS2026_분석검증보고서_v01.docx",
+  "comparison_rows": 39,
+  "baseline_table_rows": 4,
+  "figures": [
+    "replay_baseline",
+    "replay_sensitivity"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "problems": 57,
+  "responses_per_problem": 10,
+  "total_responses": 570,
+  "correct": 290,
+  "errors": 280,
+  "logical_errors": 237,
+  "arithmetic_errors": 43,
+  "label_mapping": {
+    "correct": "originally correct",
+    "logical": "originally erroneous logical solution",
+    "arithmetic": "originally erroneous arithmetic calculation"
+  },
+  "conditional_pair_definition": "Choose an ordered pair of two DISTINCT responses from the SAME problem; pool all 57*10*9 equally weighted ordered pairs. Response columns are repeated independent queries, without temporal ordering.",
+  "ordered_pairs_total": 5130,
+  "error_given_error_numerator": 1826,
+  "error_given_error_denominator": 2520,
+  "error_given_error": 0.7246031746031746,
+  "error_given_correct_numerator": 694,
+  "error_given_correct_denominator": 2610,
+  "error_given_correct": 0.26590038314176245,
+  "temporal_causal_interpretation": false,
+  "recoding": "Released labels used unchanged; no new GPT calls and no fresh blinded human recoding."
+}

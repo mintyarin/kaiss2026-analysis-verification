@@ -1,0 +1,12 @@
+{
+  "mode": "full",
+  "master_seed": 20261127,
+  "repetitions": 3000,
+  "config_sha256": "0cfe61e297d070341496445a608a0c95b0b567a108ec0aefffcc0b9115316fe2",
+  "candidate_conditions": 324,
+  "feasible_conditions": 270,
+  "infeasible_conditions": 54,
+  "negative_control_repetitions": 3000,
+  "numpy_version": "2.2.6",
+  "pandas_version": "2.2.3"
+}

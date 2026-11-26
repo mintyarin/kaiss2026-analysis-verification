@@ -1,0 +1,17 @@
+{
+  "name": "replay",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\.venv\\Scripts\\python.exe",
+    "scripts/replay.py",
+    "--source",
+    "data/source/main_regressions/gpt_answers_full.csv",
+    "--output",
+    "results/replay",
+    "--config",
+    "config/replay_config.json"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127",
+  "start_utc": "2026-11-26T23:30:16.813056+00:00",
+  "end_utc": "2026-11-26T23:31:03.074523+00:00",
+  "exit_code": 0
+}

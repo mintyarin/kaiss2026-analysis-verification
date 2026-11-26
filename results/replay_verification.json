@@ -1,0 +1,5462 @@
+{
+  "status": "passed",
+  "candidate_conditions": 324,
+  "verified_conditions": 270,
+  "infeasible_conditions": 54,
+  "verified_main_repetitions": 810000,
+  "verified_negative_control_repetitions": 3000,
+  "checks": [
+    "all saved repetition counts and unique repeat IDs",
+    "selected error/correct counts, realized and conditional accounting",
+    "rescue limited to originally wrong; harm limited to originally correct",
+    "all policy budgets, overhead, unique reviews, unused budget",
+    "all policy means, SD, MCSE, MC95 limits recomputed from repetitions",
+    "paired differences and paired MCSE recomputed from the same repetitions",
+    "independent finite-population random-policy mean and variance",
+    "infeasible IDs, sensitivity classification counts, negative-control ledgers"
+  ],
+  "limitation": "Response-ID uniqueness and permutation geometry are asserted inside simulation and boundary tests; aggregate saved ledgers do not contain per-response IDs.",
+  "mc_diagnostic_scope": "Fixed-label Monte Carlo diagnostics, not confidence in service efficacy; no seed changed based on these diagnostics",
+  "random_theory_diagnostics": [
+    {
+      "estimator": "conditional",
+      "conditions": 270,
+      "max_abs_z_mc": 3.5790033363478932,
+      "min_variance_ratio": 0.917991180813213,
+      "max_variance_ratio": 1.065399608322141,
+      "mean_variance_ratio": 0.999225752710418
+    },
+    {
+      "estimator": "realized",
+      "conditions": 270,
+      "max_abs_z_mc": 2.415536116503133,
+      "min_variance_ratio": 0.9236717972611356,
+      "max_variance_ratio": 1.0697653158496851,
+      "mean_variance_ratio": 1.0006133264967922
+    }
+  ],
+  "random_theory_by_condition": [
+    {
+      "condition_id": 0,
+      "estimator": "realized",
+      "mean": 250.41666666666666,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.3210905428617201,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 19.34216961209292,
+      "variance_ratio": 0.9359201046506531
+    },
+    {
+      "condition_id": 0,
+      "estimator": "conditional",
+      "mean": 250.4805,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.0305329725499877,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.443350866955652,
+      "variance_ratio": 0.917991180813213
+    },
+    {
+      "condition_id": 1,
+      "estimator": "realized",
+      "mean": 250.411,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.389364502116668,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 20.16413371123708,
+      "variance_ratio": 0.9756929295776516
+    },
+    {
+      "condition_id": 1,
+      "estimator": "conditional",
+      "mean": 250.45516666666666,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.6003547655283095,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.966395437368012,
+      "variance_ratio": 1.0061997704386911
+    },
+    {
+      "condition_id": 2,
+      "estimator": "realized",
+      "mean": 250.47233333333332,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -0.6503992960618251,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 19.894532733133268,
+      "variance_ratio": 0.9626476000876711
+    },
+    {
+      "condition_id": 2,
+      "estimator": "conditional",
+      "mean": 250.53783333333334,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.25906371682112866,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.884113343336669,
+      "variance_ratio": 0.9923233478993774
+    },
+    {
+      "condition_id": 3,
+      "estimator": "realized",
+      "mean": 250.559,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.3937906690159234,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 19.815790930310097,
+      "variance_ratio": 0.9588374775514399
+    },
+    {
+      "condition_id": 3,
+      "estimator": "conditional",
+      "mean": 250.5485,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.49898868228518045,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.934209153051019,
+      "variance_ratio": 1.0007717306396196
+    },
+    {
+      "condition_id": 4,
+      "estimator": "realized",
+      "mean": 250.449,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -0.9315273635824809,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 20.460885961987334,
+      "variance_ratio": 0.9900520424976339
+    },
+    {
+      "condition_id": 4,
+      "estimator": "conditional",
+      "mean": 250.55333333333334,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.6077046822616483,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 6.185717461376015,
+      "variance_ratio": 1.0431872233364414
+    },
+    {
+      "condition_id": 5,
+      "estimator": "realized",
+      "mean": 250.38466666666667,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.706637606890185,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 20.795630098921862,
+      "variance_ratio": 1.0062494895242116
+    },
+    {
+      "condition_id": 5,
+      "estimator": "conditional",
+      "mean": 250.482,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -0.9967935242817153,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.9905061687229075,
+      "variance_ratio": 1.0102659126528766
+    },
+    {
+      "condition_id": 6,
+      "estimator": "realized",
+      "mean": 250.56866666666667,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.5102580112746863,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 21.454436367678117,
+      "variance_ratio": 1.038127507573095
+    },
+    {
+      "condition_id": 6,
+      "estimator": "conditional",
+      "mean": 250.5825,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 1.2637495097034037,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.950427225741913,
+      "variance_ratio": 1.0035068193862235
+    },
+    {
+      "condition_id": 7,
+      "estimator": "realized",
+      "mean": 250.38833333333332,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.6624603391371446,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 20.715769145270645,
+      "variance_ratio": 1.0023852140268021
+    },
+    {
+      "condition_id": 7,
+      "estimator": "conditional",
+      "mean": 250.47466666666668,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.161741938038211,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.555043236634435,
+      "variance_ratio": 0.936827484559805
+    },
+    {
+      "condition_id": 8,
+      "estimator": "realized",
+      "mean": 250.566,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.4781290892722571,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 21.14335845281761,
+      "variance_ratio": 1.0230752109347319
+    },
+    {
+      "condition_id": 8,
+      "estimator": "conditional",
+      "mean": 250.55966666666666,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.7501601305057493,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 6.303707791486052,
+      "variance_ratio": 1.0630856434658114
+    },
+    {
+      "condition_id": 9,
+      "estimator": "realized",
+      "mean": 256.6936666666667,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 0.6340076704127643,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 29.252910859175284,
+      "variance_ratio": 1.0167763671261716
+    },
+    {
+      "condition_id": 9,
+      "estimator": "conditional",
+      "mean": 256.65619999999996,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 0.461500406430763,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.561575418472822,
+      "variance_ratio": 1.0026823601607164
+    },
+    {
+      "condition_id": 10,
+      "estimator": "realized",
+      "mean": 256.45866666666666,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -1.7656907599859748,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 28.656510392353,
+      "variance_ratio": 0.9960466044394025
+    },
+    {
+      "condition_id": 10,
+      "estimator": "conditional",
+      "mean": 256.5198,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -2.0952000067988616,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.349431103701233,
+      "variance_ratio": 0.9778372409118811
+    },
+    {
+      "condition_id": 11,
+      "estimator": "realized",
+      "mean": 256.605,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -0.2714104607729635,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 28.441122040680238,
+      "variance_ratio": 0.9885601089316766
+    },
+    {
+      "condition_id": 11,
+      "estimator": "conditional",
+      "mean": 256.567,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -1.2104766966482927,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.415516172057352,
+      "variance_ratio": 0.98557674317308
+    },
+    {
+      "condition_id": 12,
+      "estimator": "realized",
+      "mean": 256.51,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -1.2415013156152293,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 28.73281093697899,
+      "variance_ratio": 0.99869866839803
+    },
+    {
+      "condition_id": 12,
+      "estimator": "conditional",
+      "mean": 256.585,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -0.8730822139645033,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.420221740580189,
+      "variance_ratio": 0.9861278322334176
+    },
+    {
+      "condition_id": 13,
+      "estimator": "realized",
+      "mean": 256.51233333333334,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -1.2176745226890753,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 29.02152172946537,
+      "variance_ratio": 1.0087337145562603
+    },
+    {
+      "condition_id": 13,
+      "estimator": "conditional",
+      "mean": 256.69419999999997,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 1.1737776476533985,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.29369092364121,
+      "variance_ratio": 0.9713092723352359
+    },
+    {
+      "condition_id": 14,
+      "estimator": "realized",
+      "mean": 256.64366666666666,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 0.12343353628528651,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 29.068382683116592,
+      "variance_ratio": 1.0103625134967464
+    },
+    {
+      "condition_id": 14,
+      "estimator": "conditional",
+      "mean": 256.609,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -0.4232229037187403,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.58458052684228,
+      "variance_ratio": 1.0053765858409425
+    },
+    {
+      "condition_id": 15,
+      "estimator": "realized",
+      "mean": 256.846,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 2.189556865720771,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 28.479777259086358,
+      "variance_ratio": 0.9899036918910152
+    },
+    {
+      "condition_id": 15,
+      "estimator": "conditional",
+      "mean": 256.702,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 1.3199819234838577,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.505231077025671,
+      "variance_ratio": 0.9960836356850745
+    },
+    {
+      "condition_id": 16,
+      "estimator": "realized",
+      "mean": 256.55333333333334,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -0.7990037327046712,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 28.878781816160945,
+      "variance_ratio": 1.0037723426369918
+    },
+    {
+      "condition_id": 16,
+      "estimator": "conditional",
+      "mean": 256.688,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 1.0575639925069849,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.669945981993996,
+      "variance_ratio": 1.0153740958626416
+    },
+    {
+      "condition_id": 17,
+      "estimator": "realized",
+      "mean": 256.61133333333333,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -0.2067377371170059,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 28.892569078581747,
+      "variance_ratio": 1.004251562044056
+    },
+    {
+      "condition_id": 17,
+      "estimator": "conditional",
+      "mean": 256.525,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -1.9977304895789108,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.839521507169056,
+      "variance_ratio": 1.0352338038599758
+    },
+    {
+      "condition_id": 18,
+      "estimator": "realized",
+      "mean": 262.686,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.46330409171135845,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 35.980730910303436,
+      "variance_ratio": 0.9959417699851885
+    },
+    {
+      "condition_id": 18,
+      "estimator": "conditional",
+      "mean": 262.7289333333334,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.1270655244726211,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.484344310325667,
+      "variance_ratio": 0.9881487217417668
+    },
+    {
+      "condition_id": 19,
+      "estimator": "realized",
+      "mean": 262.68766666666664,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.44811641444686484,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 37.72935767478048,
+      "variance_ratio": 1.044343522556536
+    },
+    {
+      "condition_id": 19,
+      "estimator": "conditional",
+      "mean": 262.73873333333336,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.03038523411313721,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 10.987308831832834,
+      "variance_ratio": 0.945382242484313
+    },
+    {
+      "condition_id": 20,
+      "estimator": "realized",
+      "mean": 262.75666666666666,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.18065342430389444,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 36.298221629432035,
+      "variance_ratio": 1.004729870192243
+    },
+    {
+      "condition_id": 20,
+      "estimator": "conditional",
+      "mean": 262.69276666666667,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.7081338002072771,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.598683906857843,
+      "variance_ratio": 0.9979868564323258
+    },
+    {
+      "condition_id": 21,
+      "estimator": "realized",
+      "mean": 262.568,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -1.538591642038436,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 36.25679493164388,
+      "variance_ratio": 1.0035831847949221
+    },
+    {
+      "condition_id": 21,
+      "estimator": "conditional",
+      "mean": 262.72193333333337,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.23953035203413794,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.203673486717795,
+      "variance_ratio": 0.9639989306797759
+    },
+    {
+      "condition_id": 22,
+      "estimator": "realized",
+      "mean": 262.81766666666664,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.7365224121846702,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 36.44256874513726,
+      "variance_ratio": 1.0087253788511998
+    },
+    {
+      "condition_id": 22,
+      "estimator": "conditional",
+      "mean": 262.7032666666667,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.5394365588645451,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.773713900188952,
+      "variance_ratio": 1.0130469817214203
+    },
+    {
+      "condition_id": 23,
+      "estimator": "realized",
+      "mean": 262.86133333333333,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 1.1344395565150236,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 36.80170545737468,
+      "variance_ratio": 1.0186662345204207
+    },
+    {
+      "condition_id": 23,
+      "estimator": "conditional",
+      "mean": 262.78003333333334,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.6939277167252648,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.936750248971885,
+      "variance_ratio": 1.0270751365114548
+    },
+    {
+      "condition_id": 24,
+      "estimator": "realized",
+      "mean": 262.70733333333334,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.26890182272542623,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 35.45949938868512,
+      "variance_ratio": 0.981514151894085
+    },
+    {
+      "condition_id": 24,
+      "estimator": "conditional",
+      "mean": 262.7679,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.4989886822853631,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.736598456152056,
+      "variance_ratio": 1.0098534534196817
+    },
+    {
+      "condition_id": 25,
+      "estimator": "realized",
+      "mean": 262.756,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.17457835339788982,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 35.69702967655886,
+      "variance_ratio": 0.9880889581680267
+    },
+    {
+      "condition_id": 25,
+      "estimator": "conditional",
+      "mean": 262.763,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.4202633029920273,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.855042680893632,
+      "variance_ratio": 1.0200447630942664
+    },
+    {
+      "condition_id": 26,
+      "estimator": "realized",
+      "mean": 262.84,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.9400372875290913,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 36.2271423807936,
+      "variance_ratio": 1.002762406193953
+    },
+    {
+      "condition_id": 26,
+      "estimator": "conditional",
+      "mean": 262.81596666666667,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 1.2712471648739585,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.292165787484716,
+      "variance_ratio": 0.9716130836104052
+    },
+    {
+      "condition_id": 27,
+      "estimator": "realized",
+      "mean": 232.927,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.9372876287484122,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 24.64722007335779,
+      "variance_ratio": 1.001453814092976
+    },
+    {
+      "condition_id": 27,
+      "estimator": "conditional",
+      "mean": 232.81279999999998,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.4119764209620901,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.725184554851616,
+      "variance_ratio": 1.0359241694335983
+    },
+    {
+      "condition_id": 28,
+      "estimator": "realized",
+      "mean": 232.79733333333334,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.4943083340701302,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 25.081953540068913,
+      "variance_ratio": 1.0191176920904108
+    },
+    {
+      "condition_id": 28,
+      "estimator": "conditional",
+      "mean": 232.75946666666667,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -1.161741938038051,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 14.729240128931862,
+      "variance_ratio": 0.9703145800119829
+    },
+    {
+      "condition_id": 29,
+      "estimator": "realized",
+      "mean": 232.849,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.07612193389084937,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 24.152249749916642,
+      "variance_ratio": 0.9813424215384551
+    },
+    {
+      "condition_id": 29,
+      "estimator": "conditional",
+      "mean": 232.89039999999997,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.6789324063836987,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 14.646950156718905,
+      "variance_ratio": 0.9648935834685038
+    },
+    {
+      "condition_id": 30,
+      "estimator": "realized",
+      "mean": 232.709,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -1.4695600825199517,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 23.958305101700567,
+      "variance_ratio": 0.9734621572692664
+    },
+    {
+      "condition_id": 30,
+      "estimator": "conditional",
+      "mean": 232.7157333333333,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -1.7765496620410022,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.169795727464711,
+      "variance_ratio": 0.9993369543381817
+    },
+    {
+      "condition_id": 31,
+      "estimator": "realized",
+      "mean": 232.829,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.14468978273908578,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 25.697658219406474,
+      "variance_ratio": 1.0441347040553424
+    },
+    {
+      "condition_id": 31,
+      "estimator": "conditional",
+      "mean": 232.86933333333334,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.38277502713913963,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.532316994553739,
+      "variance_ratio": 1.0232186799358218
+    },
+    {
+      "condition_id": 32,
+      "estimator": "realized",
+      "mean": 232.87866666666667,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.4036593135590886,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 25.426420362343002,
+      "variance_ratio": 1.0331138998561606
+    },
+    {
+      "condition_id": 32,
+      "estimator": "conditional",
+      "mean": 232.85199999999995,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.13910123408846345,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.564084028009335,
+      "variance_ratio": 1.0253113890950099
+    },
+    {
+      "condition_id": 33,
+      "estimator": "realized",
+      "mean": 232.877,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.38525833717326063,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 24.54071790596866,
+      "variance_ratio": 0.9971264700183272
+    },
+    {
+      "condition_id": 33,
+      "estimator": "conditional",
+      "mean": 232.83226666666664,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.13831200722936637,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.25503053906858,
+      "variance_ratio": 1.004951947352068
+    },
+    {
+      "condition_id": 34,
+      "estimator": "realized",
+      "mean": 232.816,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.2882173985487319,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 24.23355518506169,
+      "variance_ratio": 0.9846459842887431
+    },
+    {
+      "condition_id": 34,
+      "estimator": "conditional",
+      "mean": 232.7637333333333,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -1.1017606966723577,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 14.547320502389686,
+      "variance_ratio": 0.958330304891267
+    },
+    {
+      "condition_id": 35,
+      "estimator": "realized",
+      "mean": 232.87666666666667,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.3815781418959695,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 24.79572079582083,
+      "variance_ratio": 1.0074876229551337
+    },
+    {
+      "condition_id": 35,
+      "estimator": "conditional",
+      "mean": 232.82160000000002,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.2882651106439992,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.006775698566189,
+      "variance_ratio": 0.9885977234281292
+    },
+    {
+      "condition_id": 36,
+      "estimator": "realized",
+      "mean": 238.998,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.4746363348950733,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 34.94831210403467,
+      "variance_ratio": 1.0237265627450376
+    },
+    {
+      "condition_id": 36,
+      "estimator": "conditional",
+      "mean": 238.9105,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.4607111795716659,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 20.01329084694898,
+      "variance_ratio": 1.041707225866362
+    },
+    {
+      "condition_id": 37,
+      "estimator": "realized",
+      "mean": 238.71133333333333,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -2.2126670996810174,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 33.89663710125597,
+      "variance_ratio": 0.9929202785240832
+    },
+    {
+      "condition_id": 37,
+      "estimator": "conditional",
+      "mean": 238.68159999999997,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -3.321066627218015,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.558660993664553,
+      "variance_ratio": 1.0180433913234712
+    },
+    {
+      "condition_id": 38,
+      "estimator": "realized",
+      "mean": 238.91533333333334,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.3003069811221127,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 34.13621029231965,
+      "variance_ratio": 0.9999379976826909
+    },
+    {
+      "condition_id": 38,
+      "estimator": "conditional",
+      "mean": 238.95069999999998,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.04163171686904535,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.06875576192064,
+      "variance_ratio": 0.9925434461220469
+    },
+    {
+      "condition_id": 39,
+      "estimator": "realized",
+      "mean": 238.93,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.16281703795771735,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 35.52227409136379,
+      "variance_ratio": 1.0405393956705773
+    },
+    {
+      "condition_id": 39,
+      "estimator": "conditional",
+      "mean": 238.8865,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.7606173864021746,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.82037454151384,
+      "variance_ratio": 1.031665783362174
+    },
+    {
+      "condition_id": 40,
+      "estimator": "realized",
+      "mean": 238.87433333333334,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.6846538676951814,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 34.161261642769816,
+      "variance_ratio": 1.0006718166096857
+    },
+    {
+      "condition_id": 40,
+      "estimator": "conditional",
+      "mean": 238.9162,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.38948345544954444,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.333862180726907,
+      "variance_ratio": 1.0063424397111569
+    },
+    {
+      "condition_id": 41,
+      "estimator": "realized",
+      "mean": 238.951,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.03404356248203669,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 33.16632110703568,
+      "variance_ratio": 0.9715274318465307
+    },
+    {
+      "condition_id": 41,
+      "estimator": "conditional",
+      "mean": 238.987,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.49523985470031395,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 18.764765921973986,
+      "variance_ratio": 0.976720540469793
+    },
+    {
+      "condition_id": 42,
+      "estimator": "realized",
+      "mean": 238.84033333333332,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -1.0033805541218432,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 33.41397788151607,
+      "variance_ratio": 0.9787819400964459
+    },
+    {
+      "condition_id": 42,
+      "estimator": "conditional",
+      "mean": 238.819,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -1.6041035931132464,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.035864288096032,
+      "variance_ratio": 0.9908314195385871
+    },
+    {
+      "condition_id": 43,
+      "estimator": "realized",
+      "mean": 239.07,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 1.1495869649746868,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 35.979759919973326,
+      "variance_ratio": 1.0539403402836631
+    },
+    {
+      "condition_id": 43,
+      "estimator": "conditional",
+      "mean": 239.011,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.7951460615308226,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 20.19905201733911,
+      "variance_ratio": 1.0513762380723328
+    },
+    {
+      "condition_id": 44,
+      "estimator": "realized",
+      "mean": 238.988,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.38089319182854914,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 33.96584461487162,
+      "variance_ratio": 0.9949475458158189
+    },
+    {
+      "condition_id": 44,
+      "estimator": "conditional",
+      "mean": 238.89939999999999,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.5994178002311136,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 18.773417445815273,
+      "variance_ratio": 0.9771708589590982
+    },
+    {
+      "condition_id": 45,
+      "estimator": "realized",
+      "mean": 244.841,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -1.76937003736835,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 41.89901867289097,
+      "variance_ratio": 0.9762453754422783
+    },
+    {
+      "condition_id": 45,
+      "estimator": "conditional",
+      "mean": 245.03866666666667,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.1570561451559358,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.82644703790152,
+      "variance_ratio": 1.0045498069803598
+    },
+    {
+      "condition_id": 46,
+      "estimator": "realized",
+      "mean": 245.095,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.3542260333453067,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 41.80257585861955,
+      "variance_ratio": 0.97399826192007
+    },
+    {
+      "condition_id": 46,
+      "estimator": "conditional",
+      "mean": 244.96766666666667,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.9555564208421119,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 24.314059241969552,
+      "variance_ratio": 1.025108085967513
+    },
+    {
+      "condition_id": 47,
+      "estimator": "realized",
+      "mean": 244.98633333333333,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.5542940703983462,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 44.08484150272314,
+      "variance_ratio": 1.0271749555792102
+    },
+    {
+      "condition_id": 47,
+      "estimator": "conditional",
+      "mean": 244.98833333333334,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.7231291105484322,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 24.685092252973206,
+      "variance_ratio": 1.040751255047408
+    },
+    {
+      "condition_id": 48,
+      "estimator": "realized",
+      "mean": 245.20433333333332,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 1.2683198800566595,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 42.83819395354008,
+      "variance_ratio": 0.9981281200387911
+    },
+    {
+      "condition_id": 48,
+      "estimator": "conditional",
+      "mean": 245.18066666666667,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 1.4399444062164164,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.591890185617423,
+      "variance_ratio": 0.9946606262597473
+    },
+    {
+      "condition_id": 49,
+      "estimator": "realized",
+      "mean": 245.19033333333334,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 1.1512712777340093,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 42.78036667778148,
+      "variance_ratio": 0.9967807469421921
+    },
+    {
+      "condition_id": 49,
+      "estimator": "conditional",
+      "mean": 245.14166666666668,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 1.0013315787269572,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 25.028606757808163,
+      "variance_ratio": 1.05523421295456
+    },
+    {
+      "condition_id": 50,
+      "estimator": "realized",
+      "mean": 245.08166666666668,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.2427511739903564,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 43.78025730799155,
+      "variance_ratio": 1.0200781566336083
+    },
+    {
+      "condition_id": 50,
+      "estimator": "conditional",
+      "mean": 245.09766666666667,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.5064863374565114,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 24.63834066911192,
+      "variance_ratio": 1.0387801556858804
+    },
+    {
+      "condition_id": 51,
+      "estimator": "realized",
+      "mean": 245.139,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.7220930692170704,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 41.732256418806266,
+      "variance_ratio": 0.972359821925631
+    },
+    {
+      "condition_id": 51,
+      "estimator": "conditional",
+      "mean": 245.10466666666667,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.5852117167495732,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.320151606090924,
+      "variance_ratio": 0.9832038220967837
+    },
+    {
+      "condition_id": 52,
+      "estimator": "realized",
+      "mean": 245.21266666666668,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 1.337991667153741,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 43.39457107924864,
+      "variance_ratio": 1.0110916837015909
+    },
+    {
+      "condition_id": 52,
+      "estimator": "conditional",
+      "mean": 244.995,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.648152558840876,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.756227075691893,
+      "variance_ratio": 1.0015892543905573
+    },
+    {
+      "condition_id": 53,
+      "estimator": "realized",
+      "mean": 245.031,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.18085329155888247,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 41.46719473157719,
+      "variance_ratio": 0.9661838957450081
+    },
+    {
+      "condition_id": 53,
+      "estimator": "conditional",
+      "mean": 245.12766666666667,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.8438808201408337,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.02304223630099,
+      "variance_ratio": 0.9706773568793822
+    },
+    {
+      "condition_id": 54,
+      "estimator": "realized",
+      "mean": 220.896,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -1.7615543516992993,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.398983661220406,
+      "variance_ratio": 0.986527470210924
+    },
+    {
+      "condition_id": 54,
+      "estimator": "conditional",
+      "mean": 220.896,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -1.7615543516992993,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.398983661220406,
+      "variance_ratio": 0.986527470210924
+    },
+    {
+      "condition_id": 55,
+      "estimator": "realized",
+      "mean": 221.11466666666666,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.6976765443109074,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 24.10155207291319,
+      "variance_ratio": 1.0161485446931495
+    },
+    {
+      "condition_id": 55,
+      "estimator": "conditional",
+      "mean": 221.11466666666666,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.6976765443109074,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 24.10155207291319,
+      "variance_ratio": 1.0161485446931495
+    },
+    {
+      "condition_id": 56,
+      "estimator": "realized",
+      "mean": 221.126,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.8251366822139446,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 25.169847282427472,
+      "variance_ratio": 1.06118907233911
+    },
+    {
+      "condition_id": 56,
+      "estimator": "conditional",
+      "mean": 221.126,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.8251366822139446,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 25.169847282427472,
+      "variance_ratio": 1.06118907233911
+    },
+    {
+      "condition_id": 57,
+      "estimator": "realized",
+      "mean": 221.103,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.5664675788226842,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.487553517839274,
+      "variance_ratio": 0.9902616749888848
+    },
+    {
+      "condition_id": 57,
+      "estimator": "conditional",
+      "mean": 221.103,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.5664675788226842,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.487553517839274,
+      "variance_ratio": 0.9902616749888848
+    },
+    {
+      "condition_id": 58,
+      "estimator": "realized",
+      "mean": 221.21266666666668,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 1.7998318544131335,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.75269045237301,
+      "variance_ratio": 1.001440146373458
+    },
+    {
+      "condition_id": 58,
+      "estimator": "conditional",
+      "mean": 221.21266666666668,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 1.7998318544131335,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.75269045237301,
+      "variance_ratio": 1.001440146373458
+    },
+    {
+      "condition_id": 59,
+      "estimator": "realized",
+      "mean": 221.07966666666667,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.30404964784591804,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.174378014893847,
+      "variance_ratio": 0.9770578435265455
+    },
+    {
+      "condition_id": 59,
+      "estimator": "conditional",
+      "mean": 221.07966666666667,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.30404964784591804,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.174378014893847,
+      "variance_ratio": 0.9770578435265455
+    },
+    {
+      "condition_id": 60,
+      "estimator": "realized",
+      "mean": 221.07533333333333,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.25531488923594264,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.457477381349342,
+      "variance_ratio": 0.988993631244989
+    },
+    {
+      "condition_id": 60,
+      "estimator": "conditional",
+      "mean": 221.07533333333333,
+      "theory_mean": 221.05263157894737,
+      "z_mc": 0.25531488923594264,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.457477381349342,
+      "variance_ratio": 0.988993631244989
+    },
+    {
+      "condition_id": 61,
+      "estimator": "realized",
+      "mean": 220.99366666666666,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -0.6631478691825791,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.644841502723125,
+      "variance_ratio": 0.9968931133482869
+    },
+    {
+      "condition_id": 61,
+      "estimator": "conditional",
+      "mean": 220.99366666666666,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -0.6631478691825791,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.644841502723125,
+      "variance_ratio": 0.9968931133482869
+    },
+    {
+      "condition_id": 62,
+      "estimator": "realized",
+      "mean": 220.903,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -1.6828289724062375,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.774182394131383,
+      "variance_ratio": 1.002346270812014
+    },
+    {
+      "condition_id": 62,
+      "estimator": "conditional",
+      "mean": 220.903,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -1.6828289724062375,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.774182394131383,
+      "variance_ratio": 1.002346270812014
+    },
+    {
+      "condition_id": 63,
+      "estimator": "realized",
+      "mean": 227.14866666666666,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.08643617503151113,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 35.12160542403023,
+      "variance_ratio": 1.0271228911942483
+    },
+    {
+      "condition_id": 63,
+      "estimator": "conditional",
+      "mean": 227.20780000000002,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.5102351650423366,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 29.515764414804938,
+      "variance_ratio": 1.0284444850453707
+    },
+    {
+      "condition_id": 64,
+      "estimator": "realized",
+      "mean": 227.01933333333332,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -1.29785724410615,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 33.65084316994554,
+      "variance_ratio": 0.9841108033230814
+    },
+    {
+      "condition_id": 64,
+      "estimator": "conditional",
+      "mean": 227.01236666666665,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -1.4878899379662194,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 27.78116412026231,
+      "variance_ratio": 0.9680042375352765
+    },
+    {
+      "condition_id": 65,
+      "estimator": "realized",
+      "mean": 227.33966666666666,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 1.7025954553287153,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 33.48212059575415,
+      "variance_ratio": 0.9791765522795735
+    },
+    {
+      "condition_id": 65,
+      "estimator": "conditional",
+      "mean": 227.28186666666662,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 1.2674983372886186,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 28.806793446704454,
+      "variance_ratio": 1.0037411681346797
+    },
+    {
+      "condition_id": 66,
+      "estimator": "realized",
+      "mean": 227.26666666666668,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 1.0188294395367916,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 35.83416694453708,
+      "variance_ratio": 1.0479615812330587
+    },
+    {
+      "condition_id": 66,
+      "estimator": "conditional",
+      "mean": 227.19826666666668,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.4127656478223858,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 29.947019335334,
+      "variance_ratio": 1.0434710904360929
+    },
+    {
+      "condition_id": 67,
+      "estimator": "realized",
+      "mean": 227.29066666666668,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 1.2436292255506478,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 33.586041569412025,
+      "variance_ratio": 0.9822156961236692
+    },
+    {
+      "condition_id": 67,
+      "estimator": "conditional",
+      "mean": 227.34090000000003,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 1.871059578535852,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 28.67975044014672,
+      "variance_ratio": 0.999314493710068
+    },
+    {
+      "condition_id": 68,
+      "estimator": "realized",
+      "mean": 227.11166666666668,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.43300251180265065,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 33.87849005223962,
+      "variance_ratio": 0.9907682815644739
+    },
+    {
+      "condition_id": 68,
+      "estimator": "conditional",
+      "mean": 227.0989,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.6031666278162318,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 28.048678349449816,
+      "variance_ratio": 0.9773254778668009
+    },
+    {
+      "condition_id": 69,
+      "estimator": "realized",
+      "mean": 227.094,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.5984801320630129,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 34.070520840280096,
+      "variance_ratio": 0.9963841757079545
+    },
+    {
+      "condition_id": 69,
+      "estimator": "conditional",
+      "mean": 227.18506666666664,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.2778078547482501,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 28.8867058975214,
+      "variance_ratio": 1.0065256299624046
+    },
+    {
+      "condition_id": 70,
+      "estimator": "realized",
+      "mean": 227.248,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.8439851615258077,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 34.72607135711905,
+      "variance_ratio": 1.015555592676235
+    },
+    {
+      "condition_id": 70,
+      "estimator": "conditional",
+      "mean": 227.2543666666667,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.9863362683858643,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 29.090804533733472,
+      "variance_ratio": 1.0136372234101523
+    },
+    {
+      "condition_id": 71,
+      "estimator": "realized",
+      "mean": 227.167,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.08528588372917684,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 34.216516505501836,
+      "variance_ratio": 1.0006537837726752
+    },
+    {
+      "condition_id": 71,
+      "estimator": "conditional",
+      "mean": 227.1275,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.31075807615637935,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 28.182681310436813,
+      "variance_ratio": 0.9819946642808821
+    },
+    {
+      "condition_id": 72,
+      "estimator": "realized",
+      "mean": 233.12066666666666,
+      "theory_mean": 233.26315789473685,
+      "z_mc": -1.1776120132917176,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 43.09980615760808,
+      "variance_ratio": 0.9812558481322471
+    },
+    {
+      "condition_id": 72,
+      "estimator": "conditional",
+      "mean": 233.16160000000002,
+      "theory_mean": 233.26315789473685,
+      "z_mc": -0.9518075932566594,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 33.097878066022,
+      "variance_ratio": 0.9690581719325158
+    },
+    {
+      "condition_id": 73,
+      "estimator": "realized",
+      "mean": 233.32333333333332,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.4973170654505253,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 43.56130932533067,
+      "variance_ratio": 0.9917629181780693
+    },
+    {
+      "condition_id": 73,
+      "estimator": "conditional",
+      "mean": 233.18560000000002,
+      "theory_mean": 233.26315789473685,
+      "z_mc": -0.7268779381337779,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 33.78289360453484,
+      "variance_ratio": 0.9891144397141683
+    },
+    {
+      "condition_id": 74,
+      "estimator": "realized",
+      "mean": 233.32,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.4697688898133413,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 44.104301433811266,
+      "variance_ratio": 1.0041252517808665
+    },
+    {
+      "condition_id": 74,
+      "estimator": "conditional",
+      "mean": 233.38039999999998,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 1.0988010959464818,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 34.17836862954318,
+      "variance_ratio": 1.0006933785215166
+    },
+    {
+      "condition_id": 75,
+      "estimator": "realized",
+      "mean": 233.129,
+      "theory_mean": 233.26315789473685,
+      "z_mc": -1.1087415741987576,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 45.828968656218755,
+      "variance_ratio": 1.0433908529272098
+    },
+    {
+      "condition_id": 75,
+      "estimator": "conditional",
+      "mean": 233.162,
+      "theory_mean": 233.26315789473685,
+      "z_mc": -0.9480587656714201,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 35.30616472157386,
+      "variance_ratio": 1.0337136228125803
+    },
+    {
+      "condition_id": 76,
+      "estimator": "realized",
+      "mean": 233.286,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.18877749831387672,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 44.817143047682556,
+      "variance_ratio": 1.0203545591667365
+    },
+    {
+      "condition_id": 76,
+      "estimator": "conditional",
+      "mean": 233.30120000000002,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.3565332340413991,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 33.56302623541181,
+      "variance_ratio": 0.9826770400003569
+    },
+    {
+      "condition_id": 77,
+      "estimator": "realized",
+      "mean": 233.373,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.9077848824449426,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 43.40233844614871,
+      "variance_ratio": 0.9881436187243876
+    },
+    {
+      "condition_id": 77,
+      "estimator": "conditional",
+      "mean": 233.408,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 1.3574701993378488,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 34.135474491497156,
+      "variance_ratio": 0.9994374999749046
+    },
+    {
+      "condition_id": 78,
+      "estimator": "realized",
+      "mean": 233.48433333333332,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 1.8278939487277335,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 46.987417027898175,
+      "variance_ratio": 1.0697653158496851
+    },
+    {
+      "condition_id": 78,
+      "estimator": "conditional",
+      "mean": 233.40519999999998,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 1.3312284062401083,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 34.71138342114038,
+      "variance_ratio": 1.0162992834839992
+    },
+    {
+      "condition_id": 79,
+      "estimator": "realized",
+      "mean": 233.32966666666667,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.5496585991613159,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 42.664541402689785,
+      "variance_ratio": 0.9713461495900407
+    },
+    {
+      "condition_id": 79,
+      "estimator": "conditional",
+      "mean": 233.2808,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.1653430271867367,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 32.67124177392465,
+      "variance_ratio": 0.956566876131763
+    },
+    {
+      "condition_id": 80,
+      "estimator": "realized",
+      "mean": 233.27666666666667,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.11164260652971456,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 43.32723129932199,
+      "variance_ratio": 0.9864336498491043
+    },
+    {
+      "condition_id": 80,
+      "estimator": "conditional",
+      "mean": 233.296,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.3077984754311573,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 34.425939313104365,
+      "variance_ratio": 1.007941891358422
+    },
+    {
+      "condition_id": 81,
+      "estimator": "realized",
+      "mean": 250.54866666666666,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.26929109625663894,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 20.64384617094587,
+      "variance_ratio": 0.9989050378621416
+    },
+    {
+      "condition_id": 81,
+      "estimator": "conditional",
+      "mean": 250.55166666666668,
+      "theory_mean": 250.5263157894737,
+      "z_mc": 0.5702164064078702,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.672554740469046,
+      "variance_ratio": 0.956645153271762
+    },
+    {
+      "condition_id": 82,
+      "estimator": "realized",
+      "mean": 250.41,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.4014128478676218,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 20.745481827275754,
+      "variance_ratio": 1.0038229377676946
+    },
+    {
+      "condition_id": 82,
+      "estimator": "conditional",
+      "mean": 250.4595,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.5028852483083586,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.850393214404802,
+      "variance_ratio": 0.9866366336434119
+    },
+    {
+      "condition_id": 83,
+      "estimator": "realized",
+      "mean": 250.42333333333335,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -1.240768237855476,
+      "theory_variance": 20.666475178789636,
+      "empirical_variance": 19.81205957541403,
+      "variance_ratio": 0.9586569264480811
+    },
+    {
+      "condition_id": 83,
+      "estimator": "conditional",
+      "mean": 250.51816666666667,
+      "theory_mean": 250.5263157894737,
+      "z_mc": -0.18329793825383617,
+      "theory_variance": 5.929633073526477,
+      "empirical_variance": 5.9070556574413695,
+      "variance_ratio": 0.9961924429715715
+    },
+    {
+      "condition_id": 90,
+      "estimator": "realized",
+      "mean": 256.576,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -0.5675434585667961,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 28.855842614204732,
+      "variance_ratio": 1.0029750189606543
+    },
+    {
+      "condition_id": 90,
+      "estimator": "conditional",
+      "mean": 256.5938,
+      "theory_mean": 256.63157894736844,
+      "z_mc": -0.7081338002075814,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.562295658552848,
+      "variance_ratio": 1.0027667105270948
+    },
+    {
+      "condition_id": 91,
+      "estimator": "realized",
+      "mean": 256.7146666666667,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 0.8484488067464094,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 27.912555740802492,
+      "variance_ratio": 0.970188134779694
+    },
+    {
+      "condition_id": 91,
+      "estimator": "conditional",
+      "mean": 256.6542,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 0.4240121305778373,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.225444174724904,
+      "variance_ratio": 0.9633166065077471
+    },
+    {
+      "condition_id": 92,
+      "estimator": "realized",
+      "mean": 256.6963333333333,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 0.6612382908993,
+      "theory_variance": 28.77025057324655,
+      "empirical_variance": 29.559973213293322,
+      "variance_ratio": 1.0274492791794152
+    },
+    {
+      "condition_id": 92,
+      "estimator": "conditional",
+      "mean": 256.672,
+      "theory_mean": 256.63157894736844,
+      "z_mc": 0.7576577856771867,
+      "theory_variance": 8.538671625878127,
+      "empirical_variance": 8.507571857285761,
+      "variance_ratio": 0.9963577743758043
+    },
+    {
+      "condition_id": 99,
+      "estimator": "realized",
+      "mean": 262.65066666666667,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.7852828497187259,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 35.45911926197621,
+      "variance_ratio": 0.9815036300381441
+    },
+    {
+      "condition_id": 99,
+      "estimator": "conditional",
+      "mean": 262.77139999999997,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.5552210960656648,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.27552054684895,
+      "variance_ratio": 0.9701808753090111
+    },
+    {
+      "condition_id": 100,
+      "estimator": "realized",
+      "mean": 262.97433333333333,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 2.1641640750486206,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 36.535186284317,
+      "variance_ratio": 1.011289019821482
+    },
+    {
+      "condition_id": 100,
+      "estimator": "conditional",
+      "mean": 262.73546666666664,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.022098352083028825,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.64306313660109,
+      "variance_ratio": 1.0018053834598761
+    },
+    {
+      "condition_id": 101,
+      "estimator": "realized",
+      "mean": 262.7013333333333,
+      "theory_mean": 262.7368421052632,
+      "z_mc": -0.3235774608779139,
+      "theory_variance": 36.127343982006636,
+      "empirical_variance": 36.5583176614427,
+      "variance_ratio": 1.0119292932148767
+    },
+    {
+      "condition_id": 101,
+      "estimator": "conditional",
+      "mean": 262.7746666666667,
+      "theory_mean": 262.7368421052632,
+      "z_mc": 0.6077046822618309,
+      "theory_variance": 11.622080824111894,
+      "empirical_variance": 11.304779815494056,
+      "variance_ratio": 0.9726984338329893
+    },
+    {
+      "condition_id": 108,
+      "estimator": "realized",
+      "mean": 232.76433333333333,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.8586476665100252,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 25.077153606757808,
+      "variance_ratio": 1.0189226635432769
+    },
+    {
+      "condition_id": 108,
+      "estimator": "conditional",
+      "mean": 232.81840000000003,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.3332510416684689,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.08074168722908,
+      "variance_ratio": 0.993470362925915
+    },
+    {
+      "condition_id": 109,
+      "estimator": "realized",
+      "mean": 232.88233333333332,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.4441414616077217,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 24.362608758475044,
+      "variance_ratio": 0.9898896260841452
+    },
+    {
+      "condition_id": 109,
+      "estimator": "conditional",
+      "mean": 232.87946666666667,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.5252304753835602,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 14.92559358008225,
+      "variance_ratio": 0.983249708696093
+    },
+    {
+      "condition_id": 110,
+      "estimator": "realized",
+      "mean": 232.89933333333335,
+      "theory_mean": 232.8421052631579,
+      "z_mc": 0.6318314207436059,
+      "theory_variance": 24.611439615596204,
+      "empirical_variance": 24.440679782149598,
+      "variance_ratio": 0.9930617698064929
+    },
+    {
+      "condition_id": 110,
+      "estimator": "conditional",
+      "mean": 232.82773333333333,
+      "theory_mean": 232.8421052631579,
+      "z_mc": -0.20204207618056536,
+      "theory_variance": 15.179860668227786,
+      "empirical_variance": 15.001564717127934,
+      "variance_ratio": 0.988254440867627
+    },
+    {
+      "condition_id": 117,
+      "estimator": "realized",
+      "mean": 238.95366666666666,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.05904173396649642,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 34.39831932866511,
+      "variance_ratio": 1.007615850107826
+    },
+    {
+      "condition_id": 117,
+      "estimator": "conditional",
+      "mean": 238.978,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.3827750271390508,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.33668156052017,
+      "variance_ratio": 1.0064891906041291
+    },
+    {
+      "condition_id": 118,
+      "estimator": "realized",
+      "mean": 239.064,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 1.093341079134719,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 35.24898699566522,
+      "variance_ratio": 1.0325341089405846
+    },
+    {
+      "condition_id": 118,
+      "estimator": "conditional",
+      "mean": 238.9558,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.10536178582086583,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.168956012004003,
+      "variance_ratio": 0.9977589464285028
+    },
+    {
+      "condition_id": 119,
+      "estimator": "realized",
+      "mean": 238.946,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.012828009051225399,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 33.455569189729914,
+      "variance_ratio": 0.9800002572177731
+    },
+    {
+      "condition_id": 119,
+      "estimator": "conditional",
+      "mean": 239.0251,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.9713409580439062,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 18.541420463487828,
+      "variance_ratio": 0.9650952370777257
+    },
+    {
+      "condition_id": 126,
+      "estimator": "realized",
+      "mean": 245.14766666666668,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.7945517277978832,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 42.596059908858514,
+      "variance_ratio": 0.9924864069666315
+    },
+    {
+      "condition_id": 126,
+      "estimator": "conditional",
+      "mean": 245.21466666666666,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 1.8223248199252085,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.37437634767144,
+      "variance_ratio": 0.9854899981935226
+    },
+    {
+      "condition_id": 127,
+      "estimator": "realized",
+      "mean": 245.11666666666667,
+      "theory_mean": 245.05263157894737,
+      "z_mc": 0.5353726797973386,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 41.97704790485718,
+      "variance_ratio": 0.9780634532700918
+    },
+    {
+      "condition_id": 127,
+      "estimator": "conditional",
+      "mean": 245.036,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.1870467658390222,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.118410136712235,
+      "variance_ratio": 0.9746981748300334
+    },
+    {
+      "condition_id": 128,
+      "estimator": "realized",
+      "mean": 244.984,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.573802170785415,
+      "theory_variance": 42.91853229410591,
+      "empirical_variance": 41.72365188396132,
+      "variance_ratio": 0.972159336625109
+    },
+    {
+      "condition_id": 128,
+      "estimator": "conditional",
+      "mean": 245.03533333333334,
+      "theory_mean": 245.05263157894737,
+      "z_mc": -0.19454442100971386,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 22.947067244637104,
+      "variance_ratio": 0.9674741657745612
+    },
+    {
+      "condition_id": 135,
+      "estimator": "realized",
+      "mean": 220.98,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -0.816849800183197,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 24.180993664554855,
+      "variance_ratio": 1.019497891552247
+    },
+    {
+      "condition_id": 135,
+      "estimator": "conditional",
+      "mean": 220.98,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -0.816849800183197,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 24.180993664554855,
+      "variance_ratio": 1.019497891552247
+    },
+    {
+      "condition_id": 136,
+      "estimator": "realized",
+      "mean": 220.954,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -1.10925835184273,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.951867955985332,
+      "variance_ratio": 1.0098376939595628
+    },
+    {
+      "condition_id": 136,
+      "estimator": "conditional",
+      "mean": 220.954,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -1.10925835184273,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.951867955985332,
+      "variance_ratio": 1.0098376939595628
+    },
+    {
+      "condition_id": 137,
+      "estimator": "realized",
+      "mean": 220.86366666666666,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -2.1251906274812025,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.967068911859506,
+      "variance_ratio": 1.0104785833571734
+    },
+    {
+      "condition_id": 137,
+      "estimator": "conditional",
+      "mean": 220.86366666666666,
+      "theory_mean": 221.05263157894737,
+      "z_mc": -2.1251906274812025,
+      "theory_variance": 23.71853229410591,
+      "empirical_variance": 23.967068911859506,
+      "variance_ratio": 1.0104785833571734
+    },
+    {
+      "condition_id": 144,
+      "estimator": "realized",
+      "mean": 227.13,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.26128045304222886,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 34.2891963987996,
+      "variance_ratio": 1.002779289746403
+    },
+    {
+      "condition_id": 144,
+      "estimator": "conditional",
+      "mean": 227.12346666666667,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.3519951795954887,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 28.713447131265973,
+      "variance_ratio": 1.000488618007133
+    },
+    {
+      "condition_id": 145,
+      "estimator": "realized",
+      "mean": 227.26833333333335,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 1.034440535787739,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 35.38012393019895,
+      "variance_ratio": 1.0346832026400785
+    },
+    {
+      "condition_id": 145,
+      "estimator": "conditional",
+      "mean": 227.2221,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.6564394408721176,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 29.381348706235418,
+      "variance_ratio": 1.0237609168938222
+    },
+    {
+      "condition_id": 146,
+      "estimator": "realized",
+      "mean": 227.13133333333334,
+      "theory_mean": 227.15789473684208,
+      "z_mc": -0.2487915760413112,
+      "theory_variance": 34.19416091797342,
+      "empirical_variance": 32.49158208291653,
+      "variance_ratio": 0.9502084920539177
+    },
+    {
+      "condition_id": 146,
+      "estimator": "conditional",
+      "mean": 227.2221,
+      "theory_mean": 227.15789473684208,
+      "z_mc": 0.6564394408721176,
+      "theory_variance": 28.699424075868155,
+      "empirical_variance": 28.02650375791931,
+      "variance_ratio": 0.9765528285107761
+    },
+    {
+      "condition_id": 153,
+      "estimator": "realized",
+      "mean": 233.259,
+      "theory_mean": 233.26315789473685,
+      "z_mc": -0.03436272434764246,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 43.053603534511495,
+      "variance_ratio": 0.9802039502664706
+    },
+    {
+      "condition_id": 153,
+      "estimator": "conditional",
+      "mean": 233.37,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 1.0013315787267973,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 34.435538512837624,
+      "variance_ratio": 1.0082229420930633
+    },
+    {
+      "condition_id": 154,
+      "estimator": "realized",
+      "mean": 233.43366666666665,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 1.409161679042114,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 42.679159608758475,
+      "variance_ratio": 0.9716789631563396
+    },
+    {
+      "condition_id": 154,
+      "estimator": "conditional",
+      "mean": 233.346,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.7764019236039158,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 33.742091363787935,
+      "variance_ratio": 0.9879198089058103
+    },
+    {
+      "condition_id": 155,
+      "estimator": "realized",
+      "mean": 233.32333333333332,
+      "theory_mean": 233.26315789473685,
+      "z_mc": 0.4973170654505253,
+      "theory_variance": 43.92310755614409,
+      "empirical_variance": 42.63966877848172,
+      "variance_ratio": 0.9707798730765616
+    },
+    {
+      "condition_id": 155,
+      "estimator": "conditional",
+      "mean": 233.23839999999998,
+      "theory_mean": 233.26315789473685,
+      "z_mc": -0.23203269686381153,
+      "theory_variance": 34.15468650351251,
+      "empirical_variance": 33.4810457885962,
+      "variance_ratio": 0.9802767706608277
+    },
+    {
+      "condition_id": 162,
+      "estimator": "realized",
+      "mean": 206.35566666666668,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.32296353007140416,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 46.04251539402023,
+      "variance_ratio": 1.006689627616667
+    },
+    {
+      "condition_id": 162,
+      "estimator": "conditional",
+      "mean": 206.34466666666665,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.5303420500202269,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.821645437368009,
+      "variance_ratio": 0.9918146511463194
+    },
+    {
+      "condition_id": 163,
+      "estimator": "realized",
+      "mean": 206.41733333333335,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.8223989934242051,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 45.44631499388686,
+      "variance_ratio": 0.993654093965673
+    },
+    {
+      "condition_id": 163,
+      "estimator": "conditional",
+      "mean": 206.3045,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.20733603231399342,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.883657635878626,
+      "variance_ratio": 0.9987866619201932
+    },
+    {
+      "condition_id": 164,
+      "estimator": "realized",
+      "mean": 206.28033333333335,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.28715763056498045,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 47.01741902856508,
+      "variance_ratio": 1.0280052609703902
+    },
+    {
+      "condition_id": 164,
+      "estimator": "conditional",
+      "mean": 206.25,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -1.208251936559891,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 9.215571857285761,
+      "variance_ratio": 1.036103667013252
+    },
+    {
+      "condition_id": 165,
+      "estimator": "realized",
+      "mean": 206.53766666666667,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 1.7969730597503657,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 44.77283883516728,
+      "variance_ratio": 0.978928976156011
+    },
+    {
+      "condition_id": 165,
+      "estimator": "conditional",
+      "mean": 206.358,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.7752144424966306,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.700902967655884,
+      "variance_ratio": 0.9782396155901629
+    },
+    {
+      "condition_id": 166,
+      "estimator": "realized",
+      "mean": 206.34766666666667,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.2581719023931246,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 48.229537734800495,
+      "variance_ratio": 1.0545074474509708
+    },
+    {
+      "condition_id": 166,
+      "estimator": "conditional",
+      "mean": 206.316,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.003866406196872223,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.997143047682561,
+      "variance_ratio": 1.0115457888787234
+    },
+    {
+      "condition_id": 167,
+      "estimator": "realized",
+      "mean": 206.403,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.7063139938339253,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 44.09862387462488,
+      "variance_ratio": 0.9641877049254178
+    },
+    {
+      "condition_id": 167,
+      "estimator": "conditional",
+      "mean": 206.34216666666666,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.48442847643099907,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.66989527064577,
+      "variance_ratio": 0.9747534305681866
+    },
+    {
+      "condition_id": 168,
+      "estimator": "realized",
+      "mean": 206.04166666666666,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -2.2201078562981347,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 46.608133266644444,
+      "variance_ratio": 1.019056494211435
+    },
+    {
+      "condition_id": 168,
+      "estimator": "conditional",
+      "mean": 206.30133333333333,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.26549322552691096,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.759117928198288,
+      "variance_ratio": 0.9847847041670948
+    },
+    {
+      "condition_id": 169,
+      "estimator": "realized",
+      "mean": 206.43866666666668,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.9951766672327204,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 46.1836327664777,
+      "variance_ratio": 1.0097750671047951
+    },
+    {
+      "condition_id": 169,
+      "estimator": "conditional",
+      "mean": 206.347,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.5731947187039238,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.73083461153718,
+      "variance_ratio": 0.9816048203181394
+    },
+    {
+      "condition_id": 170,
+      "estimator": "realized",
+      "mean": 206.46433333333334,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 1.2030498060336083,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 46.76031466044238,
+      "variance_ratio": 1.0223838413240243
+    },
+    {
+      "condition_id": 170,
+      "estimator": "conditional",
+      "mean": 206.41116666666667,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 1.7516431074951488,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.878651522729799,
+      "variance_ratio": 0.9982238262903149
+    },
+    {
+      "condition_id": 171,
+      "estimator": "realized",
+      "mean": 221.58433333333332,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.037053070526056886,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 63.2566401022563,
+      "variance_ratio": 0.9979441399988652
+    },
+    {
+      "condition_id": 171,
+      "estimator": "conditional",
+      "mean": 221.5416,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.5715837161222851,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 13.050699673224408,
+      "variance_ratio": 1.018948477002886
+    },
+    {
+      "condition_id": 172,
+      "estimator": "realized",
+      "mean": 221.737,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 1.0873326135866415,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 61.9618182727576,
+      "variance_ratio": 0.9775168796353362
+    },
+    {
+      "condition_id": 172,
+      "estimator": "conditional",
+      "mean": 221.64360000000002,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.9894777859133751,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.683686935645213,
+      "variance_ratio": 0.9902935328726312
+    },
+    {
+      "condition_id": 173,
+      "estimator": "realized",
+      "mean": 221.27,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -2.125422058526337,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 62.57462487495831,
+      "variance_ratio": 0.9871845881419884
+    },
+    {
+      "condition_id": 173,
+      "estimator": "conditional",
+      "mean": 221.5526,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.4032339462945944,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 13.177865861953983,
+      "variance_ratio": 1.0288771243227004
+    },
+    {
+      "condition_id": 174,
+      "estimator": "realized",
+      "mean": 221.65866666666668,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.5484337214050311,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 64.50699388685115,
+      "variance_ratio": 1.0176698672939721
+    },
+    {
+      "condition_id": 174,
+      "estimator": "conditional",
+      "mean": 221.5886,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.14772893677666155,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.257835985328441,
+      "variance_ratio": 0.9570447272054713
+    },
+    {
+      "condition_id": 175,
+      "estimator": "realized",
+      "mean": 221.55433333333335,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.16933373924547393,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 61.11141836167611,
+      "variance_ratio": 0.9641008713467604
+    },
+    {
+      "condition_id": 175,
+      "estimator": "conditional",
+      "mean": 221.5276,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.7858470595385947,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.744846522174056,
+      "variance_ratio": 0.9950686383541822
+    },
+    {
+      "condition_id": 176,
+      "estimator": "realized",
+      "mean": 221.54333333333332,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.2450089028286032,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 65.09315327331333,
+      "variance_ratio": 1.0269171862138464
+    },
+    {
+      "condition_id": 176,
+      "estimator": "conditional",
+      "mean": 221.52360000000002,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.8470651576574781,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.879016045348447,
+      "variance_ratio": 1.0055440791138248
+    },
+    {
+      "condition_id": 177,
+      "estimator": "realized",
+      "mean": 221.252,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -2.249254144389373,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 63.38695831943983,
+      "variance_ratio": 1.0000000554089024
+    },
+    {
+      "condition_id": 177,
+      "estimator": "conditional",
+      "mean": 221.37060000000002,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -3.1886574107100984,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.914680533511172,
+      "variance_ratio": 1.0083286252919164
+    },
+    {
+      "condition_id": 178,
+      "estimator": "realized",
+      "mean": 221.651,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.4956904255744897,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 63.9705225075025,
+      "variance_ratio": 1.0092064321758145
+    },
+    {
+      "condition_id": 178,
+      "estimator": "conditional",
+      "mean": 221.59120000000004,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.18752070055447953,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.601643107702568,
+      "variance_ratio": 0.98388786607906
+    },
+    {
+      "condition_id": 179,
+      "estimator": "realized",
+      "mean": 221.532,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.3229772531866588,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 63.28006935645216,
+      "variance_ratio": 0.9983137626486219
+    },
+    {
+      "condition_id": 179,
+      "estimator": "conditional",
+      "mean": 221.52839999999998,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.7736034399152529,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.82498843614538,
+      "variance_ratio": 1.0013258110138763
+    },
+    {
+      "condition_id": 180,
+      "estimator": "realized",
+      "mean": 236.999,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.9687058067213281,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 78.79793164388128,
+      "variance_ratio": 1.0012917067248823
+    },
+    {
+      "condition_id": 180,
+      "estimator": "conditional",
+      "mean": 236.89163333333335,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.6497173413525623,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 16.760186727798157,
+      "variance_ratio": 0.9613990805631772
+    },
+    {
+      "condition_id": 181,
+      "estimator": "realized",
+      "mean": 236.94766666666666,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.6517614714348406,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 81.0499445370679,
+      "variance_ratio": 1.02990821716295
+    },
+    {
+      "condition_id": 181,
+      "estimator": "conditional",
+      "mean": 237.11493333333334,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 3.5790033363478932,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.88583894186951,
+      "variance_ratio": 1.0259688267848694
+    },
+    {
+      "condition_id": 182,
+      "estimator": "realized",
+      "mean": 236.905,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.38832721872921144,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 77.62651717239079,
+      "variance_ratio": 0.9864064480515726
+    },
+    {
+      "condition_id": 182,
+      "estimator": "conditional",
+      "mean": 236.84053333333333,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.020620833051029144,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 18.497429525397358,
+      "variance_ratio": 1.0610509314316843
+    },
+    {
+      "condition_id": 183,
+      "estimator": "realized",
+      "mean": 237.03133333333332,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 1.1683395763497935,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 80.41715727464711,
+      "variance_ratio": 1.0218673381098475
+    },
+    {
+      "condition_id": 183,
+      "estimator": "conditional",
+      "mean": 236.81579999999997,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.34507675308219893,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.039303461153715,
+      "variance_ratio": 0.9774097954302594
+    },
+    {
+      "condition_id": 184,
+      "estimator": "realized",
+      "mean": 236.539,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.8714447302615982,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 79.24956218739582,
+      "variance_ratio": 1.00703061266176
+    },
+    {
+      "condition_id": 184,
+      "estimator": "conditional",
+      "mean": 236.7833666666667,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.7705425350086409,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.63496498721796,
+      "variance_ratio": 1.0115781762953249
+    },
+    {
+      "condition_id": 185,
+      "estimator": "realized",
+      "mean": 236.816,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.161180167773989,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 81.58867355785262,
+      "variance_ratio": 1.036753890512875
+    },
+    {
+      "condition_id": 185,
+      "estimator": "conditional",
+      "mean": 236.7969,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.59301005046391,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.303508226075355,
+      "variance_ratio": 0.9925651288523378
+    },
+    {
+      "condition_id": 186,
+      "estimator": "realized",
+      "mean": 236.752,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.5563315468324327,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 78.890126042014,
+      "variance_ratio": 1.0024632284175325
+    },
+    {
+      "condition_id": 186,
+      "estimator": "conditional",
+      "mean": 236.79223333333334,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.6542281485827313,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.32353085584084,
+      "variance_ratio": 0.9937136684336462
+    },
+    {
+      "condition_id": 187,
+      "estimator": "realized",
+      "mean": 236.98833333333334,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.9028472435450086,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 80.54637934867176,
+      "variance_ratio": 1.0235093734824436
+    },
+    {
+      "condition_id": 187,
+      "estimator": "conditional",
+      "mean": 236.9077333333333,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.8609197798627568,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.235725437368018,
+      "variance_ratio": 0.988676967473255
+    },
+    {
+      "condition_id": 188,
+      "estimator": "realized",
+      "mean": 236.90233333333333,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.3718625779350877,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 79.08982449705461,
+      "variance_ratio": 1.0050008128782721
+    },
+    {
+      "condition_id": 188,
+      "estimator": "conditional",
+      "mean": 236.9089,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.8762243043926485,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.193201857285764,
+      "variance_ratio": 0.9862377267024152
+    },
+    {
+      "condition_id": 189,
+      "estimator": "realized",
+      "mean": 162.19133333333335,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.6924594669004881,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 46.62226564410359,
+      "variance_ratio": 1.0059015041823323
+    },
+    {
+      "condition_id": 189,
+      "estimator": "conditional",
+      "mean": 162.06106666666665,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.5073047130971312,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.411421336000892,
+      "variance_ratio": 0.9842611789320365
+    },
+    {
+      "condition_id": 190,
+      "estimator": "realized",
+      "mean": 162.03666666666666,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.5518786211946368,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 46.786250972546405,
+      "variance_ratio": 1.009439579526067
+    },
+    {
+      "condition_id": 190,
+      "estimator": "conditional",
+      "mean": 162.10266666666666,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.02980354776853542,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.653437368011552,
+      "variance_ratio": 0.9948899998986308
+    },
+    {
+      "condition_id": 191,
+      "estimator": "realized",
+      "mean": 162.135,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.23924149946916146,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 46.614979993331104,
+      "variance_ratio": 1.0057443121846945
+    },
+    {
+      "condition_id": 191,
+      "estimator": "conditional",
+      "mean": 162.0512,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.6205581946171743,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.603739806602192,
+      "variance_ratio": 0.9927073904313657
+    },
+    {
+      "condition_id": 192,
+      "estimator": "realized",
+      "mean": 162.07366666666667,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.25420291477531515,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 45.45472479715459,
+      "variance_ratio": 0.9807111562248676
+    },
+    {
+      "condition_id": 192,
+      "estimator": "conditional",
+      "mean": 162.16933333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.7354226787192475,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.824801155940868,
+      "variance_ratio": 1.0024159270321602
+    },
+    {
+      "condition_id": 193,
+      "estimator": "realized",
+      "mean": 162.04666666666665,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.47142572756787965,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 47.61369345337335,
+      "variance_ratio": 1.027292114674012
+    },
+    {
+      "condition_id": 193,
+      "estimator": "conditional",
+      "mean": 162.01039999999998,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -1.0888766452279377,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.5938764654885,
+      "variance_ratio": 0.9922742138109619
+    },
+    {
+      "condition_id": 194,
+      "estimator": "realized",
+      "mean": 162.23166666666665,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 1.0169528045285003,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 46.42947371346004,
+      "variance_ratio": 1.0017419102554959
+    },
+    {
+      "condition_id": 194,
+      "estimator": "conditional",
+      "mean": 162.19786666666667,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 1.062939503656144,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 23.239421922863173,
+      "variance_ratio": 1.0206251748412272
+    },
+    {
+      "condition_id": 195,
+      "estimator": "realized",
+      "mean": 161.962,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -1.1525935602750184,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 46.34800533511169,
+      "variance_ratio": 0.999984184345102
+    },
+    {
+      "condition_id": 195,
+      "estimator": "conditional",
+      "mean": 162.01733333333334,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -1.0092931176728455,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.878365677448038,
+      "variance_ratio": 1.0047683650278212
+    },
+    {
+      "condition_id": 196,
+      "estimator": "realized",
+      "mean": 162.13466666666667,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.23655973634840674,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 47.04221229298656,
+      "variance_ratio": 1.0149620884321913
+    },
+    {
+      "condition_id": 196,
+      "estimator": "conditional",
+      "mean": 162.13866666666667,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.3834186145349065,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.64090519061909,
+      "variance_ratio": 0.9943396137580126
+    },
+    {
+      "condition_id": 197,
+      "estimator": "realized",
+      "mean": 162.13766666666666,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.26069560443634243,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 48.20811726130932,
+      "variance_ratio": 1.0401171413916956
+    },
+    {
+      "condition_id": 197,
+      "estimator": "conditional",
+      "mean": 162.15493333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.570133813797936,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 23.43682126931199,
+      "variance_ratio": 1.0292945274245917
+    },
+    {
+      "condition_id": 198,
+      "estimator": "realized",
+      "mean": 177.257,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.7504402599190609,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 67.7588706235412,
+      "variance_ratio": 1.0245723708587553
+    },
+    {
+      "condition_id": 198,
+      "estimator": "conditional",
+      "mean": 177.2485,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -1.2235564610895175,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 29.13785036678892,
+      "variance_ratio": 1.011098391411365
+    },
+    {
+      "condition_id": 199,
+      "estimator": "realized",
+      "mean": 177.51733333333334,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.0029502324346602,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 64.51987284650438,
+      "variance_ratio": 0.975595940155498
+    },
+    {
+      "condition_id": 199,
+      "estimator": "conditional",
+      "mean": 177.4099,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.42321037831214453,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 27.008274748249416,
+      "variance_ratio": 0.9372010223470921
+    },
+    {
+      "condition_id": 200,
+      "estimator": "realized",
+      "mean": 177.32933333333332,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.2632626199181933,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 63.94285384016895,
+      "variance_ratio": 0.9668709167613468
+    },
+    {
+      "condition_id": 200,
+      "estimator": "conditional",
+      "mean": 177.4825,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.1639493655523017,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.4674328942981,
+      "variance_ratio": 0.9878345603642344
+    },
+    {
+      "condition_id": 201,
+      "estimator": "realized",
+      "mean": 177.62866666666667,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.7527996875513618,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 67.64265910859177,
+      "variance_ratio": 1.0228151528547196
+    },
+    {
+      "condition_id": 201,
+      "estimator": "conditional",
+      "mean": 177.47020000000003,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.038452264408772,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 29.17415667889296,
+      "variance_ratio": 1.0123582391113282
+    },
+    {
+      "condition_id": 202,
+      "estimator": "realized",
+      "mean": 177.561,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.2970528630343223,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 65.73485728576193,
+      "variance_ratio": 0.9939675493046934
+    },
+    {
+      "condition_id": 202,
+      "estimator": "conditional",
+      "mean": 177.4597,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.9313205927001096,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 29.26888220406802,
+      "variance_ratio": 1.0156452635460225
+    },
+    {
+      "condition_id": 203,
+      "estimator": "realized",
+      "mean": 177.33766666666668,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.2071361636967434,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 68.31842069578751,
+      "variance_ratio": 1.0330332489527951
+    },
+    {
+      "condition_id": 203,
+      "estimator": "conditional",
+      "mean": 177.17710000000002,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -1.9520518287057531,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 29.24219298766255,
+      "variance_ratio": 1.0147191340122403
+    },
+    {
+      "condition_id": 204,
+      "estimator": "realized",
+      "mean": 177.55133333333333,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.2319461738175477,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 66.20209892186284,
+      "variance_ratio": 1.0010326444938318
+    },
+    {
+      "condition_id": 204,
+      "estimator": "conditional",
+      "mean": 177.49239999999998,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.2649592274485681,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.872186302100705,
+      "variance_ratio": 1.0018797117530938
+    },
+    {
+      "condition_id": 205,
+      "estimator": "realized",
+      "mean": 177.35833333333332,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.0679425522680608,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 68.73150772479715,
+      "variance_ratio": 1.0392794799302099
+    },
+    {
+      "condition_id": 205,
+      "estimator": "conditional",
+      "mean": 177.2818,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.8837960165289532,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.64257628542848,
+      "variance_ratio": 0.993912126101208
+    },
+    {
+      "condition_id": 206,
+      "estimator": "realized",
+      "mean": 177.42033333333333,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.3496382820185613,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 65.60285417361341,
+      "variance_ratio": 0.9919715487761994
+    },
+    {
+      "condition_id": 206,
+      "estimator": "conditional",
+      "mean": 177.38170000000002,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.13548531715302986,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.028257862620865,
+      "variance_ratio": 0.9725949609261438
+    },
+    {
+      "condition_id": 207,
+      "estimator": "realized",
+      "mean": 192.59,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.2491085616853097,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 84.11527175725243,
+      "variance_ratio": 1.0064308144760712
+    },
+    {
+      "condition_id": 207,
+      "estimator": "conditional",
+      "mean": 192.54166666666666,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.8256388233160648,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.98792653106591,
+      "variance_ratio": 0.983420224523771
+    },
+    {
+      "condition_id": 208,
+      "estimator": "realized",
+      "mean": 192.44766666666666,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -1.1018586717917696,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 85.3703846837835,
+      "variance_ratio": 1.0214481151221837
+    },
+    {
+      "condition_id": 208,
+      "estimator": "conditional",
+      "mean": 192.576,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.5103656180030537,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.06091097032345,
+      "variance_ratio": 1.0135790450880091
+    },
+    {
+      "condition_id": 209,
+      "estimator": "realized",
+      "mean": 192.693,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.36798695124889474,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 82.90171823941314,
+      "variance_ratio": 0.9919107679987323
+    },
+    {
+      "condition_id": 209,
+      "estimator": "conditional",
+      "mean": 192.582,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.45526932969592815,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.94859219739914,
+      "variance_ratio": 1.010422054553306
+    },
+    {
+      "condition_id": 210,
+      "estimator": "realized",
+      "mean": 192.55433333333335,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.46279535742620415,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 86.28914427031233,
+      "variance_ratio": 1.0324409816927917
+    },
+    {
+      "condition_id": 210,
+      "estimator": "conditional",
+      "mean": 192.68666666666667,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.5058548107728476,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 37.066844503723466,
+      "variance_ratio": 1.0418532379126073
+    },
+    {
+      "condition_id": 211,
+      "estimator": "realized",
+      "mean": 192.52866666666668,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.6165699674453906,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 84.11054840502389,
+      "variance_ratio": 1.0063743000390242
+    },
+    {
+      "condition_id": 211,
+      "estimator": "conditional",
+      "mean": 192.707,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.6925700100358118,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.93746348782928,
+      "variance_ratio": 1.0382166718078167
+    },
+    {
+      "condition_id": 212,
+      "estimator": "realized",
+      "mean": 192.853,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 1.3265819227970728,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 83.14510603534512,
+      "variance_ratio": 0.994822878636623
+    },
+    {
+      "condition_id": 212,
+      "estimator": "conditional",
+      "mean": 192.64766666666668,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.14772893677666157,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.19225864176947,
+      "variance_ratio": 1.0172708887995656
+    },
+    {
+      "condition_id": 213,
+      "estimator": "realized",
+      "mean": 192.25466666666668,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -2.2581638562216857,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 84.34525997554739,
+      "variance_ratio": 1.009182600507584
+    },
+    {
+      "condition_id": 213,
+      "estimator": "conditional",
+      "mean": 192.41166666666666,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -2.0193917366370324,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.21993720128932,
+      "variance_ratio": 0.9899414450711055
+    },
+    {
+      "condition_id": 214,
+      "estimator": "realized",
+      "mean": 192.68266666666668,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.30607769266972845,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 86.23337734800488,
+      "variance_ratio": 1.0317737360444548
+    },
+    {
+      "condition_id": 214,
+      "estimator": "conditional",
+      "mean": 192.55266666666665,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.7246289614197113,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.912530399021904,
+      "variance_ratio": 1.0094084505655023
+    },
+    {
+      "condition_id": 215,
+      "estimator": "realized",
+      "mean": 192.587,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.2670822174019242,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 81.18482594198066,
+      "variance_ratio": 0.9713683233608633
+    },
+    {
+      "condition_id": 215,
+      "estimator": "conditional",
+      "mean": 192.672,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.3711749949109559,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.47224008002667,
+      "variance_ratio": 0.9970330271754515
+    },
+    {
+      "condition_id": 216,
+      "estimator": "realized",
+      "mean": 132.515,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -1.0705112157922074,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.2535261753918,
+      "variance_ratio": 0.9908855443570135
+    },
+    {
+      "condition_id": 216,
+      "estimator": "conditional",
+      "mean": 132.515,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -1.0705112157922074,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.2535261753918,
+      "variance_ratio": 0.9908855443570135
+    },
+    {
+      "condition_id": 217,
+      "estimator": "realized",
+      "mean": 132.597,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.3175286089279836,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.25500933644549,
+      "variance_ratio": 0.9909272321825304
+    },
+    {
+      "condition_id": 217,
+      "estimator": "conditional",
+      "mean": 132.597,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.3175286089279836,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.25500933644549,
+      "variance_ratio": 0.9909272321825304
+    },
+    {
+      "condition_id": 218,
+      "estimator": "realized",
+      "mean": 132.55633333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.6909590074541732,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.346275313993544,
+      "variance_ratio": 0.9653850664986454
+    },
+    {
+      "condition_id": 218,
+      "estimator": "conditional",
+      "mean": 132.55633333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.6909590074541732,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.346275313993544,
+      "variance_ratio": 0.9653850664986454
+    },
+    {
+      "condition_id": 219,
+      "estimator": "realized",
+      "mean": 132.55533333333332,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.7001417221720709,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.443085917528066,
+      "variance_ratio": 1.024320995516355
+    },
+    {
+      "condition_id": 219,
+      "estimator": "conditional",
+      "mean": 132.55533333333332,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.7001417221720709,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.443085917528066,
+      "variance_ratio": 1.024320995516355
+    },
+    {
+      "condition_id": 220,
+      "estimator": "realized",
+      "mean": 132.86133333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 2.1097689814913347,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.6333159942203,
+      "variance_ratio": 1.001560454988615
+    },
+    {
+      "condition_id": 220,
+      "estimator": "conditional",
+      "mean": 132.86133333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 2.1097689814913347,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.6333159942203,
+      "variance_ratio": 1.001560454988615
+    },
+    {
+      "condition_id": 221,
+      "estimator": "realized",
+      "mean": 132.62533333333334,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.05735169192209823,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.67985150605757,
+      "variance_ratio": 0.9747610314734235
+    },
+    {
+      "condition_id": 221,
+      "estimator": "conditional",
+      "mean": 132.62533333333334,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.05735169192209823,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.67985150605757,
+      "variance_ratio": 0.9747610314734235
+    },
+    {
+      "condition_id": 222,
+      "estimator": "realized",
+      "mean": 132.66166666666666,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 0.27628694282644733,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.56271812826499,
+      "variance_ratio": 0.9714687148342617
+    },
+    {
+      "condition_id": 222,
+      "estimator": "conditional",
+      "mean": 132.66166666666666,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 0.27628694282644733,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.56271812826499,
+      "variance_ratio": 0.9714687148342617
+    },
+    {
+      "condition_id": 223,
+      "estimator": "realized",
+      "mean": 132.58133333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.461391139507773,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.12542669778815,
+      "variance_ratio": 1.0153924155125844
+    },
+    {
+      "condition_id": 223,
+      "estimator": "conditional",
+      "mean": 132.58133333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.461391139507773,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.12542669778815,
+      "variance_ratio": 1.0153924155125844
+    },
+    {
+      "condition_id": 224,
+      "estimator": "realized",
+      "mean": 132.62733333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.038986262486563686,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.757372012893185,
+      "variance_ratio": 0.9769399326486559
+    },
+    {
+      "condition_id": 224,
+      "estimator": "conditional",
+      "mean": 132.62733333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.038986262486563686,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.757372012893185,
+      "variance_ratio": 0.9769399326486559
+    },
+    {
+      "condition_id": 225,
+      "estimator": "realized",
+      "mean": 148.01966666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.9080425543407185,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 54.63415794153606,
+      "variance_ratio": 0.9621064857027175
+    },
+    {
+      "condition_id": 225,
+      "estimator": "conditional",
+      "mean": 148.03196666666668,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.1455839361169333,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.63157198955207,
+      "variance_ratio": 0.9903002902742043
+    },
+    {
+      "condition_id": 226,
+      "estimator": "realized",
+      "mean": 148.09033333333332,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.421677634931039,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 58.09153706791154,
+      "variance_ratio": 1.0229908665799443
+    },
+    {
+      "condition_id": 226,
+      "estimator": "conditional",
+      "mean": 148.05103333333332,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.304750991226228,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 43.29020900188951,
+      "variance_ratio": 1.0055999471731558
+    },
+    {
+      "condition_id": 227,
+      "estimator": "realized",
+      "mean": 147.87266666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.16041532556664023,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 57.399586084250316,
+      "variance_ratio": 1.0108056228743263
+    },
+    {
+      "condition_id": 227,
+      "estimator": "conditional",
+      "mean": 147.84533333333334,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.41241666101227864,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.94247904857175,
+      "variance_ratio": 0.9975224342493536
+    },
+    {
+      "condition_id": 228,
+      "estimator": "realized",
+      "mean": 148.12233333333333,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.6542671053871538,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 54.6922653106591,
+      "variance_ratio": 0.9631297553714883
+    },
+    {
+      "condition_id": 228,
+      "estimator": "conditional",
+      "mean": 148.10016666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.714912248623795,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.78614535400689,
+      "variance_ratio": 0.9938909166701951
+    },
+    {
+      "condition_id": 229,
+      "estimator": "realized",
+      "mean": 147.836,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.42692409379748053,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 56.96809336445481,
+      "variance_ratio": 1.0032070442581242
+    },
+    {
+      "condition_id": 229,
+      "estimator": "conditional",
+      "mean": 147.84496666666666,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.41547756591833157,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.93690029898855,
+      "variance_ratio": 0.9973928439698077
+    },
+    {
+      "condition_id": 230,
+      "estimator": "realized",
+      "mean": 147.71166666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -1.3306310987985879,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 58.983525063910186,
+      "variance_ratio": 1.038698758280913
+    },
+    {
+      "condition_id": 230,
+      "estimator": "conditional",
+      "mean": 147.67776666666666,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -1.811250203032196,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 43.99375359675448,
+      "variance_ratio": 1.021942774425371
+    },
+    {
+      "condition_id": 231,
+      "estimator": "realized",
+      "mean": 148.18633333333332,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 2.1194460462991773,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 54.96126697788152,
+      "variance_ratio": 0.9678668696320665
+    },
+    {
+      "condition_id": 231,
+      "estimator": "conditional",
+      "mean": 148.0866,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.6016587671036333,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.919733684561514,
+      "variance_ratio": 0.9969940760507104
+    },
+    {
+      "condition_id": 232,
+      "estimator": "realized",
+      "mean": 147.702,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -1.4008925013322426,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 56.874820940313434,
+      "variance_ratio": 1.0015645186370712
+    },
+    {
+      "condition_id": 232,
+      "estimator": "conditional",
+      "mean": 147.75366666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -1.177642887500121,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.71189718795154,
+      "variance_ratio": 0.9921661859843326
+    },
+    {
+      "condition_id": 233,
+      "estimator": "realized",
+      "mean": 147.725,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -1.233718819441994,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 57.37850116705569,
+      "variance_ratio": 1.0104343178822157
+    },
+    {
+      "condition_id": 233,
+      "estimator": "conditional",
+      "mean": 147.739,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -1.3000790837382044,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 43.189495498499504,
+      "variance_ratio": 1.0032604460244274
+    },
+    {
+      "condition_id": 234,
+      "estimator": "realized",
+      "mean": 162.94233333333332,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -1.3574327289430579,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 71.36679682116261,
+      "variance_ratio": 0.9433428826631621
+    },
+    {
+      "condition_id": 234,
+      "estimator": "conditional",
+      "mean": 163.0624,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.7307507712315996,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 49.603360693564525,
+      "variance_ratio": 0.9682099446482163
+    },
+    {
+      "condition_id": 235,
+      "estimator": "realized",
+      "mean": 163.185,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.17068719510167135,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.95242580860288,
+      "variance_ratio": 1.0171750228908198
+    },
+    {
+      "condition_id": 235,
+      "estimator": "conditional",
+      "mean": 163.2148,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.43545399793584877,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 50.86713667222407,
+      "variance_ratio": 0.9928776375875065
+    },
+    {
+      "condition_id": 236,
+      "estimator": "realized",
+      "mean": 163.07733333333334,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.5073110679016123,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.95233700122263,
+      "variance_ratio": 1.017173849014258
+    },
+    {
+      "condition_id": 236,
+      "estimator": "conditional",
+      "mean": 163.10240000000002,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.4246602806363124,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 53.39099123707902,
+      "variance_ratio": 1.0421408539174313
+    },
+    {
+      "condition_id": 237,
+      "estimator": "realized",
+      "mean": 163.26933333333332,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.7017508500236931,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.85374413693454,
+      "variance_ratio": 1.0158706256533914
+    },
+    {
+      "condition_id": 237,
+      "estimator": "conditional",
+      "mean": 163.1232,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.26549322552699794,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 52.440381887295764,
+      "variance_ratio": 1.0235858727011056
+    },
+    {
+      "condition_id": 238,
+      "estimator": "realized",
+      "mean": 163.06466666666665,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.5870755694315577,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 74.86877448038237,
+      "variance_ratio": 0.9896328360759339
+    },
+    {
+      "condition_id": 238,
+      "estimator": "conditional",
+      "mean": 163.1644,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.04977997978601306,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 51.29631141047016,
+      "variance_ratio": 1.00125471615137
+    },
+    {
+      "condition_id": 239,
+      "estimator": "realized",
+      "mean": 163.229,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.44776388462632116,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.60809503167725,
+      "variance_ratio": 1.012623578771664
+    },
+    {
+      "condition_id": 239,
+      "estimator": "conditional",
+      "mean": 163.1892,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.23955608395498673,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 51.23760256085361,
+      "variance_ratio": 1.0001087758109817
+    },
+    {
+      "condition_id": 240,
+      "estimator": "realized",
+      "mean": 163.27366666666666,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.7290387058102157,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 74.10013993553409,
+      "variance_ratio": 0.9794728462830803
+    },
+    {
+      "condition_id": 240,
+      "estimator": "conditional",
+      "mean": 163.1396,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.1399961243829606,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 52.015450323441144,
+      "variance_ratio": 1.0152916168247623
+    },
+    {
+      "condition_id": 241,
+      "estimator": "realized",
+      "mean": 163.30566666666667,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.9305490254645228,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 77.45138501722796,
+      "variance_ratio": 1.0237703815052075
+    },
+    {
+      "condition_id": 241,
+      "estimator": "conditional",
+      "mean": 163.31159999999997,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 1.176192985175861,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 50.89298976992331,
+      "variance_ratio": 0.9933822652164085
+    },
+    {
+      "condition_id": 242,
+      "estimator": "realized",
+      "mean": 162.98933333333332,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -1.0614644469509118,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 75.00622162943203,
+      "variance_ratio": 0.9914496443897952
+    },
+    {
+      "condition_id": 242,
+      "estimator": "conditional",
+      "mean": 162.878,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -2.141827932875234,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 52.18619139713237,
+      "variance_ratio": 1.0186243185448942
+    },
+    {
+      "condition_id": 243,
+      "estimator": "realized",
+      "mean": 206.203,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.9134766981209925,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 46.183852284094684,
+      "variance_ratio": 1.0097798667145952
+    },
+    {
+      "condition_id": 243,
+      "estimator": "conditional",
+      "mean": 206.2675,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.8868569214347742,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 9.14657594198066,
+      "variance_ratio": 1.0283464792919021
+    },
+    {
+      "condition_id": 244,
+      "estimator": "realized",
+      "mean": 206.30933333333334,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.05228798023153347,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 45.09867911526063,
+      "variance_ratio": 0.986053261773827
+    },
+    {
+      "condition_id": 244,
+      "estimator": "conditional",
+      "mean": 206.29516666666666,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.3787467070472151,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 9.084321412693122,
+      "variance_ratio": 1.021347223349689
+    },
+    {
+      "condition_id": 245,
+      "estimator": "realized",
+      "mean": 206.19966666666667,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.9404732096535514,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 44.39526497721463,
+      "variance_ratio": 0.9706735695343844
+    },
+    {
+      "condition_id": 245,
+      "estimator": "conditional",
+      "mean": 206.25433333333334,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -1.128668409005125,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 9.177373680115593,
+      "variance_ratio": 1.0318090587076432
+    },
+    {
+      "condition_id": 246,
+      "estimator": "realized",
+      "mean": 206.414,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.7954024818914159,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 44.0312810936979,
+      "variance_ratio": 0.9627152988573763
+    },
+    {
+      "condition_id": 246,
+      "estimator": "conditional",
+      "mean": 206.33383333333333,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.33138323113357293,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.969961959542069,
+      "variance_ratio": 1.0084898282143278
+    },
+    {
+      "condition_id": 247,
+      "estimator": "realized",
+      "mean": 206.46733333333333,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 1.2273466664128194,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 45.09529798821829,
+      "variance_ratio": 0.9859793356319981
+    },
+    {
+      "condition_id": 247,
+      "estimator": "conditional",
+      "mean": 206.33916666666667,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.42933218812413443,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.926358091586085,
+      "variance_ratio": 1.0035874598985257
+    },
+    {
+      "condition_id": 248,
+      "estimator": "realized",
+      "mean": 206.09933333333333,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -1.7530682067843584,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 47.13184350339003,
+      "variance_ratio": 1.030507077627582
+    },
+    {
+      "condition_id": 248,
+      "estimator": "conditional",
+      "mean": 206.27266666666668,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.7919688693502656,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.996318328331666,
+      "variance_ratio": 1.01145306595746
+    },
+    {
+      "condition_id": 249,
+      "estimator": "realized",
+      "mean": 206.395,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.641522366155876,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 45.303409469823265,
+      "variance_ratio": 0.990529557706678
+    },
+    {
+      "condition_id": 249,
+      "estimator": "conditional",
+      "mean": 206.29066666666668,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.461391139507512,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.973504056907856,
+      "variance_ratio": 1.0088880650385255
+    },
+    {
+      "condition_id": 250,
+      "estimator": "realized",
+      "mean": 206.47266666666667,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 1.2705410848650058,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 44.98224697121263,
+      "variance_ratio": 0.98350754873597
+    },
+    {
+      "condition_id": 250,
+      "estimator": "conditional",
+      "mean": 206.35083333333333,
+      "theory_mean": 206.31578947368422,
+      "z_mc": 0.6435955315405311,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.647381766144271,
+      "variance_ratio": 0.9722222447739074
+    },
+    {
+      "condition_id": 251,
+      "estimator": "realized",
+      "mean": 206.28566666666666,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.24396321211302424,
+      "theory_variance": 45.7365548734476,
+      "empirical_variance": 44.12410258975214,
+      "variance_ratio": 0.9647447804462514
+    },
+    {
+      "condition_id": 251,
+      "estimator": "conditional",
+      "mean": 206.299,
+      "theory_mean": 206.31578947368422,
+      "z_mc": -0.30834589421008585,
+      "theory_variance": 8.894449610289714,
+      "empirical_variance": 8.911569523174393,
+      "variance_ratio": 1.0019247860896163
+    },
+    {
+      "condition_id": 252,
+      "estimator": "realized",
+      "mean": 221.74533333333332,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 1.1446622829676223,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 61.75439635434034,
+      "variance_ratio": 0.9742445672321289
+    },
+    {
+      "condition_id": 252,
+      "estimator": "conditional",
+      "mean": 221.694,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 1.7608258222126116,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.167539846615538,
+      "variance_ratio": 0.9499947517003632
+    },
+    {
+      "condition_id": 253,
+      "estimator": "realized",
+      "mean": 221.44733333333335,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.9054466940979319,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 58.548742469712124,
+      "variance_ratio": 0.9236717972611356
+    },
+    {
+      "condition_id": 253,
+      "estimator": "conditional",
+      "mean": 221.57360000000003,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.08183893116947762,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.431686935645217,
+      "variance_ratio": 0.9706183413017503
+    },
+    {
+      "condition_id": 254,
+      "estimator": "realized",
+      "mean": 221.87633333333332,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 2.0458846856374615,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 65.05805924196954,
+      "variance_ratio": 1.026363538677843
+    },
+    {
+      "condition_id": 254,
+      "estimator": "conditional",
+      "mean": 221.795,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 3.306582799718007,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 13.154799933311109,
+      "variance_ratio": 1.0270762252559988
+    },
+    {
+      "condition_id": 255,
+      "estimator": "realized",
+      "mean": 221.50433333333334,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.5133117555317497,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 63.33242536401023,
+      "variance_ratio": 0.999139737136863
+    },
+    {
+      "condition_id": 255,
+      "estimator": "conditional",
+      "mean": 221.4894,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -1.370479896575563,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.745015978659554,
+      "variance_ratio": 0.9950818688653533
+    },
+    {
+      "condition_id": 256,
+      "estimator": "realized",
+      "mean": 221.71133333333333,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.9107572318930642,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 63.79793753473379,
+      "variance_ratio": 1.0064837114946659
+    },
+    {
+      "condition_id": 256,
+      "estimator": "conditional",
+      "mean": 221.6154,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.5578901941738331,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.312627049016339,
+      "variance_ratio": 0.9613226028976607
+    },
+    {
+      "condition_id": 257,
+      "estimator": "realized",
+      "mean": 221.59333333333333,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.09896911345767255,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 64.99362009558742,
+      "variance_ratio": 1.0253469391807053
+    },
+    {
+      "condition_id": 257,
+      "estimator": "conditional",
+      "mean": 221.5564,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.3450767530817639,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.348215111703905,
+      "variance_ratio": 0.9641011820683527
+    },
+    {
+      "condition_id": 258,
+      "estimator": "realized",
+      "mean": 221.52033333333333,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -0.40323879032022747,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 64.91389118595086,
+      "variance_ratio": 1.024089126593257
+    },
+    {
+      "condition_id": 258,
+      "estimator": "conditional",
+      "mean": 221.50160000000002,
+      "theory_mean": 221.57894736842107,
+      "z_mc": -1.1837646973119895,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 13.131174498166056,
+      "variance_ratio": 1.025231642071775
+    },
+    {
+      "condition_id": 259,
+      "estimator": "realized",
+      "mean": 221.632,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.3649787793856971,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 63.35102634211403,
+      "variance_ratio": 0.9994331883392495
+    },
+    {
+      "condition_id": 259,
+      "estimator": "conditional",
+      "mean": 221.6688,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 1.3751518040629933,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.079212964321444,
+      "variance_ratio": 0.943098528168637
+    },
+    {
+      "condition_id": 260,
+      "estimator": "realized",
+      "mean": 221.81766666666667,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 1.642283813195083,
+      "theory_variance": 63.38695480723824,
+      "empirical_variance": 61.74633666777814,
+      "variance_ratio": 0.9741174166758875
+    },
+    {
+      "condition_id": 260,
+      "estimator": "conditional",
+      "mean": 221.61720000000003,
+      "theory_mean": 221.57894736842107,
+      "z_mc": 0.5854383383278744,
+      "theory_variance": 12.808007438817187,
+      "empirical_variance": 12.682411630543514,
+      "variance_ratio": 0.9901939619512533
+    },
+    {
+      "condition_id": 261,
+      "estimator": "realized",
+      "mean": 236.547,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.822050807879227,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 77.16951417139047,
+      "variance_ratio": 0.9805992738617977
+    },
+    {
+      "condition_id": 261,
+      "estimator": "conditional",
+      "mean": 236.72106666666664,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.5878041448982982,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.301603396687785,
+      "variance_ratio": 0.9924558638870018
+    },
+    {
+      "condition_id": 262,
+      "estimator": "realized",
+      "mean": 237.23333333333332,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 2.415536116503133,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 76.216961209292,
+      "variance_ratio": 0.9684951061347061
+    },
+    {
+      "condition_id": 262,
+      "estimator": "conditional",
+      "mean": 236.84566666666666,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.04671907487989801,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.49948104923864,
+      "variance_ratio": 1.0038065365445363
+    },
+    {
+      "condition_id": 263,
+      "estimator": "realized",
+      "mean": 236.87133333333333,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.18046112870359643,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 81.01378281649437,
+      "variance_ratio": 1.0294487072474507
+    },
+    {
+      "condition_id": 263,
+      "estimator": "conditional",
+      "mean": 236.7343666666667,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.4133325652585018,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.220175657441366,
+      "variance_ratio": 0.9877849998378558
+    },
+    {
+      "condition_id": 264,
+      "estimator": "realized",
+      "mean": 236.99733333333333,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.9584154062250227,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 78.10802889852172,
+      "variance_ratio": 0.992525056598871
+    },
+    {
+      "condition_id": 264,
+      "estimator": "conditional",
+      "mean": 236.89420000000004,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.6833872953183987,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.739126068689565,
+      "variance_ratio": 1.017553072015978
+    },
+    {
+      "condition_id": 265,
+      "estimator": "realized",
+      "mean": 236.75333333333333,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.5480992264354586,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 80.28391686117595,
+      "variance_ratio": 1.0201742413720776
+    },
+    {
+      "condition_id": 265,
+      "estimator": "conditional",
+      "mean": 236.75886666666665,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.0919375501341306,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 18.276153433366687,
+      "variance_ratio": 1.0483580757443391
+    },
+    {
+      "condition_id": 266,
+      "estimator": "realized",
+      "mean": 236.662,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.1120131736334515,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 75.77167989329774,
+      "variance_ratio": 0.9628368803467555
+    },
+    {
+      "condition_id": 266,
+      "estimator": "conditional",
+      "mean": 236.77659999999997,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.8593087772819384,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 16.675630983661218,
+      "variance_ratio": 0.9565487876643064
+    },
+    {
+      "condition_id": 267,
+      "estimator": "realized",
+      "mean": 236.81566666666666,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.16323824787332025,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 79.72559642102924,
+      "variance_ratio": 1.0130796182677502
+    },
+    {
+      "condition_id": 267,
+      "estimator": "conditional",
+      "mean": 236.9782,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 1.785313061460165,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.875143141047015,
+      "variance_ratio": 1.0253552934607104
+    },
+    {
+      "condition_id": 268,
+      "estimator": "realized",
+      "mean": 236.75,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -0.5686800274280694,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 76.19356452150716,
+      "variance_ratio": 0.968197802525905
+    },
+    {
+      "condition_id": 268,
+      "estimator": "conditional",
+      "mean": 236.75466666666668,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.147033838440846,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.871008558408356,
+      "variance_ratio": 1.0251181252231558
+    },
+    {
+      "condition_id": 269,
+      "estimator": "realized",
+      "mean": 236.646,
+      "theory_mean": 236.84210526315792,
+      "z_mc": -1.210801018398194,
+      "theory_variance": 78.69627913090468,
+      "empirical_variance": 81.63389529843282,
+      "variance_ratio": 1.03732852683723
+    },
+    {
+      "condition_id": 269,
+      "estimator": "conditional",
+      "mean": 236.8795,
+      "theory_mean": 236.84210526315792,
+      "z_mc": 0.4905502862430303,
+      "theory_variance": 17.433121236167835,
+      "empirical_variance": 17.020323191063685,
+      "variance_ratio": 0.9763210477623632
+    },
+    {
+      "condition_id": 270,
+      "estimator": "realized",
+      "mean": 162.07633333333334,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.23274880980813417,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 46.79077014560409,
+      "variance_ratio": 1.0095370832169235
+    },
+    {
+      "condition_id": 270,
+      "estimator": "conditional",
+      "mean": 162.04613333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.6787153878302223,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.28241918861843,
+      "variance_ratio": 0.9785956834793468
+    },
+    {
+      "condition_id": 271,
+      "estimator": "realized",
+      "mean": 161.96766666666667,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -1.107003587219673,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 46.98494953873513,
+      "variance_ratio": 1.013726612424336
+    },
+    {
+      "condition_id": 271,
+      "estimator": "conditional",
+      "mean": 162.06533333333334,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.4583302346015895,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 23.228220962543066,
+      "variance_ratio": 1.020133252876772
+    },
+    {
+      "condition_id": 272,
+      "estimator": "realized",
+      "mean": 162.072,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.2676117303797747,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 47.828758919639874,
+      "variance_ratio": 1.0319322726119935
+    },
+    {
+      "condition_id": 272,
+      "estimator": "conditional",
+      "mean": 162.1384,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.3803577096288536,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 23.19583071690563,
+      "variance_ratio": 1.0187107433054674
+    },
+    {
+      "condition_id": 273,
+      "estimator": "realized",
+      "mean": 162.09833333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.05575244382917689,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 47.01366844503723,
+      "variance_ratio": 1.0143462389192877
+    },
+    {
+      "condition_id": 273,
+      "estimator": "conditional",
+      "mean": 162.05226666666667,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.6083145749932889,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.80935131265977,
+      "variance_ratio": 1.0017374033127502
+    },
+    {
+      "condition_id": 274,
+      "estimator": "realized",
+      "mean": 162.19333333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.7085500456257023,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 45.08565077247972,
+      "variance_ratio": 0.9727481773467265
+    },
+    {
+      "condition_id": 274,
+      "estimator": "conditional",
+      "mean": 162.19066666666666,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.980295071195325,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.305374680449034,
+      "variance_ratio": 0.9796038390582997
+    },
+    {
+      "condition_id": 275,
+      "estimator": "realized",
+      "mean": 162.313,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 1.6713030060267198,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 44.27245515171724,
+      "variance_ratio": 0.9552030261873272
+    },
+    {
+      "condition_id": 275,
+      "estimator": "conditional",
+      "mean": 162.19146666666668,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.9894777859134838,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 21.745949165277313,
+      "variance_ratio": 0.9550350797265084
+    },
+    {
+      "condition_id": 276,
+      "estimator": "realized",
+      "mean": 162.179,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.5932342314273047,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 49.36341347115705,
+      "variance_ratio": 1.0650433044429106
+    },
+    {
+      "condition_id": 276,
+      "estimator": "conditional",
+      "mean": 162.2125333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 1.2312892734831822,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 23.486498415027228,
+      "variance_ratio": 1.031476240278703
+    },
+    {
+      "condition_id": 277,
+      "estimator": "realized",
+      "mean": 162.13933333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.274104420040802,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 45.411723463376674,
+      "variance_ratio": 0.9797833783545418
+    },
+    {
+      "condition_id": 277,
+      "estimator": "conditional",
+      "mean": 162.10213333333334,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.035925357580315016,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 21.578414920529067,
+      "variance_ratio": 0.9476773378512748
+    },
+    {
+      "condition_id": 278,
+      "estimator": "realized",
+      "mean": 162.10866666666666,
+      "theory_mean": 162.10526315789474,
+      "z_mc": 0.02738221291856367,
+      "theory_variance": 46.34873837076272,
+      "empirical_variance": 45.897490719128605,
+      "variance_ratio": 0.9902640790775276
+    },
+    {
+      "condition_id": 278,
+      "estimator": "conditional",
+      "mean": 162.09573333333333,
+      "theory_mean": 162.10526315789474,
+      "z_mc": -0.10938707532330139,
+      "theory_variance": 22.769791002341673,
+      "empirical_variance": 22.328304563743472,
+      "variance_ratio": 0.9806108699657016
+    },
+    {
+      "condition_id": 279,
+      "estimator": "realized",
+      "mean": 177.42966666666666,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.41249991298640903,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 66.64726897854842,
+      "variance_ratio": 1.0077639984289903
+    },
+    {
+      "condition_id": 279,
+      "estimator": "conditional",
+      "mean": 177.37630000000001,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.08038902884581726,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 29.809544824941643,
+      "variance_ratio": 1.034406534517633
+    },
+    {
+      "condition_id": 280,
+      "estimator": "realized",
+      "mean": 177.055,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -2.11094555872359,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 68.24872457485829,
+      "variance_ratio": 1.031979383692011
+    },
+    {
+      "condition_id": 280,
+      "estimator": "conditional",
+      "mean": 177.10240000000002,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -2.7142171502877006,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 29.30620297432478,
+      "variance_ratio": 1.0169403134655544
+    },
+    {
+      "condition_id": 281,
+      "estimator": "realized",
+      "mean": 177.58033333333333,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 1.4272662414676802,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 64.9832076247638,
+      "variance_ratio": 0.9826019602956513
+    },
+    {
+      "condition_id": 281,
+      "estimator": "conditional",
+      "mean": 177.5791,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 2.1495607452688628,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.398039203067693,
+      "variance_ratio": 0.9854265635939191
+    },
+    {
+      "condition_id": 282,
+      "estimator": "realized",
+      "mean": 177.304,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.4338870468308954,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 62.861871290430145,
+      "variance_ratio": 0.9505255313726765
+    },
+    {
+      "condition_id": 282,
+      "estimator": "conditional",
+      "mean": 177.271,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.9939885931433784,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 29.124447149049686,
+      "variance_ratio": 1.0106332928634183
+    },
+    {
+      "condition_id": 283,
+      "estimator": "realized",
+      "mean": 177.27866666666668,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.6045114737435976,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 66.37113526731133,
+      "variance_ratio": 1.0035886193444117
+    },
+    {
+      "condition_id": 283,
+      "estimator": "conditional",
+      "mean": 177.256,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -1.1470338384408045,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.873128376125372,
+      "variance_ratio": 1.0019124022061967
+    },
+    {
+      "condition_id": 284,
+      "estimator": "realized",
+      "mean": 177.36066666666667,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.052227144525955296,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 63.8538708458375,
+      "variance_ratio": 0.9655254173952961
+    },
+    {
+      "condition_id": 284,
+      "estimator": "conditional",
+      "mean": 177.29619999999994,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.736872581043923,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.15583083694565,
+      "variance_ratio": 0.9770218087376205
+    },
+    {
+      "condition_id": 285,
+      "estimator": "realized",
+      "mean": 177.39633333333333,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.1879940881011839,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 65.86587518061576,
+      "variance_ratio": 0.995948652500777
+    },
+    {
+      "condition_id": 285,
+      "estimator": "conditional",
+      "mean": 177.3055,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.6419845289588924,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.12463462820941,
+      "variance_ratio": 0.9759392842523105
+    },
+    {
+      "condition_id": 286,
+      "estimator": "realized",
+      "mean": 177.444,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.5090374176870118,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 68.15958386128712,
+      "variance_ratio": 1.0306314994754768
+    },
+    {
+      "condition_id": 286,
+      "estimator": "conditional",
+      "mean": 177.31539999999998,
+      "theory_mean": 177.3684210526316,
+      "z_mc": -0.5409746670626259,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 30.30144332110703,
+      "variance_ratio": 1.0514756652856796
+    },
+    {
+      "condition_id": 287,
+      "estimator": "realized",
+      "mean": 177.51,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.9535589509597997,
+      "theory_variance": 66.13380621102289,
+      "empirical_variance": 66.77482494164721,
+      "variance_ratio": 1.0096927542409844
+    },
+    {
+      "condition_id": 287,
+      "estimator": "conditional",
+      "mean": 177.39669999999998,
+      "theory_mean": 177.3684210526316,
+      "z_mc": 0.288530562450166,
+      "theory_variance": 28.818016737338674,
+      "empirical_variance": 28.803560296765585,
+      "variance_ratio": 0.9994983540781154
+    },
+    {
+      "condition_id": 288,
+      "estimator": "realized",
+      "mean": 192.62466666666666,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.04141298451662013,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 82.9841195954207,
+      "variance_ratio": 0.9928966919826665
+    },
+    {
+      "condition_id": 288,
+      "estimator": "conditional",
+      "mean": 192.52866666666668,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.9450141146479527,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.23725730799155,
+      "variance_ratio": 1.0185356850543563
+    },
+    {
+      "condition_id": 289,
+      "estimator": "realized",
+      "mean": 192.71633333333332,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.5077820512662132,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 85.5150382349672,
+      "variance_ratio": 1.0231788803957573
+    },
+    {
+      "condition_id": 289,
+      "estimator": "conditional",
+      "mean": 192.69066666666666,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.5425856696441775,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.08967611426031,
+      "variance_ratio": 1.0143875589701827
+    },
+    {
+      "condition_id": 290,
+      "estimator": "realized",
+      "mean": 192.57466666666667,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.34097391312532993,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 82.04644036901188,
+      "variance_ratio": 0.9816774538129871
+    },
+    {
+      "condition_id": 290,
+      "estimator": "conditional",
+      "mean": 192.571,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.5562791915922816,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 33.64950883627876,
+      "variance_ratio": 0.9458007608854934
+    },
+    {
+      "condition_id": 291,
+      "estimator": "realized",
+      "mean": 192.573,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.3509592774122813,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 83.1337155718573,
+      "variance_ratio": 0.994686592880115
+    },
+    {
+      "condition_id": 291,
+      "estimator": "conditional",
+      "mean": 192.60733333333334,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.22264055684347503,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.147195287318006,
+      "variance_ratio": 1.016004274325767
+    },
+    {
+      "condition_id": 292,
+      "estimator": "realized",
+      "mean": 192.569,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.37492415170110066,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 84.75349016338778,
+      "variance_ratio": 1.0140670338792979
+    },
+    {
+      "condition_id": 292,
+      "estimator": "conditional",
+      "mean": 192.597,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.3175286089279836,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.79285528509503,
+      "variance_ratio": 1.034152108819935
+    },
+    {
+      "condition_id": 293,
+      "estimator": "realized",
+      "mean": 192.65833333333333,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.16029137408003488,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 85.69616260975882,
+      "variance_ratio": 1.0253460154264693
+    },
+    {
+      "condition_id": 293,
+      "estimator": "conditional",
+      "mean": 192.612,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.1797878881603001,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.020796265421815,
+      "variance_ratio": 1.0124515243683676
+    },
+    {
+      "condition_id": 294,
+      "estimator": "realized",
+      "mean": 192.69066666666666,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.35400744124702666,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 85.28474113593417,
+      "variance_ratio": 1.0204233986371039
+    },
+    {
+      "condition_id": 294,
+      "estimator": "conditional",
+      "mean": 192.59566666666666,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.32977222855193433,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.548697454707124,
+      "variance_ratio": 0.9991820464523723
+    },
+    {
+      "condition_id": 295,
+      "estimator": "realized",
+      "mean": 192.78166666666667,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 0.8992083313151136,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 79.0056657774814,
+      "variance_ratio": 0.945294889923472
+    },
+    {
+      "condition_id": 295,
+      "estimator": "conditional",
+      "mean": 192.75633333333334,
+      "theory_mean": 192.63157894736844,
+      "z_mc": 1.1455839361167672,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.535138268311655,
+      "variance_ratio": 0.9706935162227189
+    },
+    {
+      "condition_id": 296,
+      "estimator": "realized",
+      "mean": 192.501,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -0.7823270146089869,
+      "theory_variance": 83.57779844115886,
+      "empirical_variance": 79.82460720240083,
+      "variance_ratio": 0.9550934421729188
+    },
+    {
+      "condition_id": 296,
+      "estimator": "conditional",
+      "mean": 192.41933333333333,
+      "theory_mean": 192.63157894736844,
+      "z_mc": -1.9489909238001644,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 33.94414093586751,
+      "variance_ratio": 0.9540821080316927
+    },
+    {
+      "condition_id": 297,
+      "estimator": "realized",
+      "mean": 132.59033333333332,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.3787467070472151,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.336285317328,
+      "variance_ratio": 0.9932116900310657
+    },
+    {
+      "condition_id": 297,
+      "estimator": "conditional",
+      "mean": 132.59033333333332,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.3787467070472151,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.336285317328,
+      "variance_ratio": 0.9932116900310657
+    },
+    {
+      "condition_id": 298,
+      "estimator": "realized",
+      "mean": 132.454,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -1.6306568135811004,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.577409803267756,
+      "variance_ratio": 1.0280964929227459
+    },
+    {
+      "condition_id": 298,
+      "estimator": "conditional",
+      "mean": 132.454,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -1.6306568135811004,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.577409803267756,
+      "variance_ratio": 1.0280964929227459
+    },
+    {
+      "condition_id": 299,
+      "estimator": "realized",
+      "mean": 132.592,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.36344218251721144,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.805804601533836,
+      "variance_ratio": 0.9783012475911965
+    },
+    {
+      "condition_id": 299,
+      "estimator": "conditional",
+      "mean": 132.592,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.36344218251721144,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 34.805804601533836,
+      "variance_ratio": 0.9783012475911965
+    },
+    {
+      "condition_id": 300,
+      "estimator": "realized",
+      "mean": 132.732,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 0.9221378779822119,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.7534271423808,
+      "variance_ratio": 1.0049364690598384
+    },
+    {
+      "condition_id": 300,
+      "estimator": "conditional",
+      "mean": 132.732,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 0.9221378779822119,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.7534271423808,
+      "variance_ratio": 1.0049364690598384
+    },
+    {
+      "condition_id": 301,
+      "estimator": "realized",
+      "mean": 132.60966666666667,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.20121422250188759,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.313411025897516,
+      "variance_ratio": 1.0206761693238346
+    },
+    {
+      "condition_id": 301,
+      "estimator": "conditional",
+      "mean": 132.60966666666667,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.20121422250188759,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.313411025897516,
+      "variance_ratio": 1.0206761693238346
+    },
+    {
+      "condition_id": 302,
+      "estimator": "realized",
+      "mean": 132.59233333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.3603812776114195,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.55799388685118,
+      "variance_ratio": 0.9994433451428865
+    },
+    {
+      "condition_id": 302,
+      "estimator": "conditional",
+      "mean": 132.59233333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.3603812776114195,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.55799388685118,
+      "variance_ratio": 0.9994433451428865
+    },
+    {
+      "condition_id": 303,
+      "estimator": "realized",
+      "mean": 132.667,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 0.3252614213217281,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.661664888296094,
+      "variance_ratio": 1.0304646856923938
+    },
+    {
+      "condition_id": 303,
+      "estimator": "conditional",
+      "mean": 132.667,
+      "theory_mean": 132.63157894736844,
+      "z_mc": 0.3252614213217281,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.661664888296094,
+      "variance_ratio": 1.0304646856923938
+    },
+    {
+      "condition_id": 304,
+      "estimator": "realized",
+      "mean": 132.557,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.6848371976423283,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.27650983661221,
+      "variance_ratio": 0.9915315556963162
+    },
+    {
+      "condition_id": 304,
+      "estimator": "conditional",
+      "mean": 132.557,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.6848371976423283,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 35.27650983661221,
+      "variance_ratio": 0.9915315556963162
+    },
+    {
+      "condition_id": 305,
+      "estimator": "realized",
+      "mean": 132.56233333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.6358627191470475,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.604982883183276,
+      "variance_ratio": 1.0288715009649418
+    },
+    {
+      "condition_id": 305,
+      "estimator": "conditional",
+      "mean": 132.56233333333333,
+      "theory_mean": 132.63157894736844,
+      "z_mc": -0.6358627191470475,
+      "theory_variance": 35.577798441158855,
+      "empirical_variance": 36.604982883183276,
+      "variance_ratio": 1.0288715009649418
+    },
+    {
+      "condition_id": 306,
+      "estimator": "realized",
+      "mean": 147.955,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.4380179994609066,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 55.32208236078693,
+      "variance_ratio": 0.9742208216853969
+    },
+    {
+      "condition_id": 306,
+      "estimator": "conditional",
+      "mean": 147.94873333333334,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.4507585224659354,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.359311499388696,
+      "variance_ratio": 0.9839758778761566
+    },
+    {
+      "condition_id": 307,
+      "estimator": "realized",
+      "mean": 148.00833333333333,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.8256671168874895,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 58.58979382016226,
+      "variance_ratio": 1.0317651585421004
+    },
+    {
+      "condition_id": 307,
+      "estimator": "conditional",
+      "mean": 148.13096666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.9720282607236987,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 43.998230475714124,
+      "variance_ratio": 1.0220467690548525
+    },
+    {
+      "condition_id": 308,
+      "estimator": "realized",
+      "mean": 148.05,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 1.128517989877259,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 58.132210736912306,
+      "variance_ratio": 1.0237071291200357
+    },
+    {
+      "condition_id": 308,
+      "estimator": "conditional",
+      "mean": 148.00226666666666,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.8976506387347138,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 44.18546335000556,
+      "variance_ratio": 1.0263960520183126
+    },
+    {
+      "condition_id": 309,
+      "estimator": "realized",
+      "mean": 147.98766666666666,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.6754530838846035,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 56.9338258308325,
+      "variance_ratio": 1.0026035936406124
+    },
+    {
+      "condition_id": 309,
+      "estimator": "conditional",
+      "mean": 147.94176666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.3926013292528281,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 43.026140925864176,
+      "variance_ratio": 0.9994658385739204
+    },
+    {
+      "condition_id": 310,
+      "estimator": "realized",
+      "mean": 148.03166666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.9952636057617357,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 59.241744470379,
+      "variance_ratio": 1.0432459971340093
+    },
+    {
+      "condition_id": 310,
+      "estimator": "conditional",
+      "mean": 148.00556666666668,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.9251987828884783,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 43.21869190952539,
+      "variance_ratio": 1.0039386573350726
+    },
+    {
+      "condition_id": 311,
+      "estimator": "realized",
+      "mean": 147.92233333333334,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.20058291503700323,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 57.35075147271313,
+      "variance_ratio": 1.0099456462908678
+    },
+    {
+      "condition_id": 311,
+      "estimator": "conditional",
+      "mean": 147.8644,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.25324960590298395,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 44.21101631210405,
+      "variance_ratio": 1.0269896286706044
+    },
+    {
+      "condition_id": 312,
+      "estimator": "realized",
+      "mean": 147.80233333333334,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.6716275991731698,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 57.07561976214294,
+      "variance_ratio": 1.0051005820831367
+    },
+    {
+      "condition_id": 312,
+      "estimator": "conditional",
+      "mean": 147.849,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.3818076119529358,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 43.281486162054016,
+      "variance_ratio": 1.0053973219726773
+    },
+    {
+      "condition_id": 313,
+      "estimator": "realized",
+      "mean": 148.027,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.9613443079868038,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 55.910907969323105,
+      "variance_ratio": 0.9845900294899124
+    },
+    {
+      "condition_id": 313,
+      "estimator": "conditional",
+      "mean": 147.9887,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.7843971572145522,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 42.97365352784261,
+      "variance_ratio": 0.9982465946410616
+    },
+    {
+      "condition_id": 314,
+      "estimator": "realized",
+      "mean": 147.94966666666667,
+      "theory_mean": 147.89473684210526,
+      "z_mc": 0.39925308771818635,
+      "theory_variance": 56.785978219065385,
+      "empirical_variance": 56.87609191952873,
+      "variance_ratio": 1.00158690055696
+    },
+    {
+      "condition_id": 314,
+      "estimator": "conditional",
+      "mean": 147.85156666666666,
+      "theory_mean": 147.89473684210526,
+      "z_mc": -0.36038127761127714,
+      "theory_variance": 43.04913611380222,
+      "empirical_variance": 41.862378338335006,
+      "variance_ratio": 0.9724324833759737
+    },
+    {
+      "condition_id": 315,
+      "estimator": "realized",
+      "mean": 163.515,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 2.2487623665359187,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.51061187062353,
+      "variance_ratio": 1.0113350237256813
+    },
+    {
+      "condition_id": 315,
+      "estimator": "conditional",
+      "mean": 163.46359999999999,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 2.339336849437474,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 50.21813441813939,
+      "variance_ratio": 0.9802097371122587
+    },
+    {
+      "condition_id": 316,
+      "estimator": "realized",
+      "mean": 163.29866666666666,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.8864686430401263,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 77.9201049238635,
+      "variance_ratio": 1.0299660300081828
+    },
+    {
+      "condition_id": 316,
+      "estimator": "conditional",
+      "mean": 163.2852,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.974173261383328,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 50.95100462820939,
+      "variance_ratio": 0.9945146595127737
+    },
+    {
+      "condition_id": 317,
+      "estimator": "realized",
+      "mean": 163.00766666666667,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.9460158263155963,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 73.79487284650438,
+      "variance_ratio": 0.9754377550561459
+    },
+    {
+      "condition_id": 317,
+      "estimator": "conditional",
+      "mean": 163.0564,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.7766643448208709,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 48.90304005335111,
+      "variance_ratio": 0.9545403585795248
+    },
+    {
+      "condition_id": 318,
+      "estimator": "realized",
+      "mean": 163.281,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.7752181540644135,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 78.08673457819276,
+      "variance_ratio": 1.032168579449291
+    },
+    {
+      "condition_id": 318,
+      "estimator": "conditional",
+      "mean": 163.3324,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 1.3353600402856103,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 54.5825844348116,
+      "variance_ratio": 1.065399608322141
+    },
+    {
+      "condition_id": 319,
+      "estimator": "realized",
+      "mean": 163.09133333333332,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.41915030305299833,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.47314927197957,
+      "variance_ratio": 1.010839834402761
+    },
+    {
+      "condition_id": 319,
+      "estimator": "conditional",
+      "mean": 163.0792,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.6021927651817268,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 51.90863023674558,
+      "variance_ratio": 1.0132065913591342
+    },
+    {
+      "condition_id": 320,
+      "estimator": "realized",
+      "mean": 162.99433333333334,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -1.0299784595047865,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 71.25605323996889,
+      "variance_ratio": 0.9418790483063882
+    },
+    {
+      "condition_id": 320,
+      "estimator": "conditional",
+      "mean": 163.0716,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.6603499583947748,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 49.67031021007002,
+      "variance_ratio": 0.9695167348891126
+    },
+    {
+      "condition_id": 321,
+      "estimator": "realized",
+      "mean": 162.91733333333335,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -1.5148626661727895,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.56935600755808,
+      "variance_ratio": 1.012111517360589
+    },
+    {
+      "condition_id": 321,
+      "estimator": "conditional",
+      "mean": 163.0728,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.6511672436768337,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 51.605181887295764,
+      "variance_ratio": 1.007283571113804
+    },
+    {
+      "condition_id": 322,
+      "estimator": "realized",
+      "mean": 163.08433333333332,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.46323068547739477,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 76.84817061242637,
+      "variance_ratio": 1.0157969535129798
+    },
+    {
+      "condition_id": 322,
+      "estimator": "conditional",
+      "mean": 163.18560000000002,
+      "theory_mean": 163.15789473684214,
+      "z_mc": 0.21200793980159793,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 53.04147313104369,
+      "variance_ratio": 1.035318596284756
+    },
+    {
+      "condition_id": 323,
+      "estimator": "realized",
+      "mean": 163.03966666666668,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.7445055066612893,
+      "theory_variance": 75.6530823868477,
+      "empirical_variance": 73.6726507724797,
+      "variance_ratio": 0.9738221953172882
+    },
+    {
+      "condition_id": 323,
+      "estimator": "conditional",
+      "mean": 163.052,
+      "theory_mean": 163.15789473684214,
+      "z_mc": -0.8103342987863655,
+      "theory_variance": 51.23202975526875,
+      "empirical_variance": 52.21662154051351,
+      "variance_ratio": 1.0192182857081415
+    }
+  ],
+  "negative_control_random_theory": [
+    {
+      "condition_id": 10000,
+      "estimator": "realized",
+      "mean": 238.967,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.18403259138879507,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 34.37603634544849,
+      "variance_ratio": 1.0069631238259917
+    },
+    {
+      "condition_id": 10000,
+      "estimator": "conditional",
+      "mean": 238.94439999999997,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.03709366242408747,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.815073664554852,
+      "variance_ratio": 1.0313898686276193
+    }
+  ]
+}

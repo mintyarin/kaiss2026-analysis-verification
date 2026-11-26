@@ -1,0 +1,14 @@
+[
+  {
+    "check": "statsmodels_cluster_covariance_match",
+    "outcome": "Part2Tot",
+    "max_abs_difference": 2.1376130032724205e-15,
+    "passed": true
+  },
+  {
+    "check": "statsmodels_cluster_covariance_match",
+    "outcome": "Part3Tot",
+    "max_abs_difference": 1.0894063429134349e-15,
+    "passed": true
+  }
+]
