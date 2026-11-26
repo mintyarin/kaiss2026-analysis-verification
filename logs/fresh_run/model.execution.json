@@ -1,0 +1,13 @@
+{
+  "name": "model",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe",
+    "scripts/model.py",
+    "--output",
+    "results/model"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository",
+  "start_utc": "2026-11-26T23:46:13.458879+00:00",
+  "end_utc": "2026-11-26T23:46:15.141878+00:00",
+  "exit_code": 0
+}

@@ -1,0 +1,19 @@
+{
+  "name": "independent",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe",
+    "scripts/independent_replay_audit.py",
+    "--source",
+    "data/source/main_regressions/gpt_answers_full.csv",
+    "--replay-output",
+    "results/replay",
+    "--config",
+    "config/replay_config.json",
+    "--output",
+    "results/independent"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository",
+  "start_utc": "2026-11-26T23:47:02.065844+00:00",
+  "end_utc": "2026-11-26T23:47:03.370343+00:00",
+  "exit_code": 0
+}

@@ -1,0 +1,30 @@
+{
+  "report_pages": 8,
+  "pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "latest_render": "2026-11-26T23:44:20.1984622+00:00",
+  "source_manuscript_render_pages": 3,
+  "plots_inspected": [
+    "model_policy_crossover",
+    "replay_baseline",
+    "replay_sensitivity"
+  ],
+  "review": "Primary agent even report pages and source pages; independent model reviewer odd report pages and plots; final title border and report-mean wording checked",
+  "checks": {
+    "no_clipping": true,
+    "no_overlap": true,
+    "no_missing_glyphs": true,
+    "tables_and_mc_intervals_intact": true,
+    "formulas_and_plot_labels_intact": true,
+    "pdf_searchable_text": true
+  },
+  "status": "passed"
+}

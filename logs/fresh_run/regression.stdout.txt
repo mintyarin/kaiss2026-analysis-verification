@@ -1,0 +1,211 @@
+{
+  "data_audit": {
+    "raw_rows": 3255,
+    "raw_unique_students": 943,
+    "raw_unique_classes": 50,
+    "excluded_honors_rows": 356,
+    "excluded_missing_or_other_Honors_rows": 0,
+    "non_honors_rows": 2899,
+    "non_honors_students": 839,
+    "non_honors_classes": 44,
+    "complete_both_outcomes_rows": 2848,
+    "complete_both_outcomes_students": 825,
+    "complete_both_outcomes_classes": 44,
+    "excluded_for_missing_after_honors": 51,
+    "duplicate_full_rows_raw": 0,
+    "duplicate_student_session_keys_raw": 0,
+    "duplicate_student_session_keys_non_honors": 0,
+    "missing_key_values_raw": {
+      "Student ID": 0,
+      "Session": 0
+    },
+    "student_observation_count_distribution_non_honors": {
+      "1": 17,
+      "2": 70,
+      "3": 266,
+      "4": 486
+    },
+    "missing_by_model_column_non_honors": {
+      "Part2Tot": 0,
+      "Part3Tot": 0,
+      "Class": 0,
+      "GPTBase": 0,
+      "GPTTutor": 0,
+      "gpa_prev": 50,
+      "teacher": 0,
+      "Session": 0,
+      "Grader": 1,
+      "Year": 0
+    },
+    "maximum_treatment_arms_within_class": 1,
+    "interpretation": "One row is a student-session. Multiple sessions per student are repeated observations, not duplicates. Exclude Honors!=0; drop missing outcome or required covariate per model. No non-complier or survey-only exclusion is added to the main ITT model."
+  },
+  "models": [
+    {
+      "outcome": "Part2Tot",
+      "observations": 2848,
+      "clusters": 44,
+      "parameters": 35,
+      "rank": 35,
+      "residual_df": 2813,
+      "cluster_t_df": 43,
+      "small_sample_multiplier": 1.0356236410684614,
+      "HC1_df_factor": 1.012086740135087,
+      "cluster_factor": 1.0232558139534884,
+      "formula": "Part2Tot ~ GPTBase + GPTTutor + gpa_prev + factor(teacher) + factor(Session) + factor(Grader) + factor(Year)",
+      "factor_levels": {
+        "teacher": [
+          "teacher_1",
+          "teacher_10",
+          "teacher_11",
+          "teacher_12",
+          "teacher_13",
+          "teacher_14",
+          "teacher_15",
+          "teacher_16",
+          "teacher_17",
+          "teacher_18",
+          "teacher_19",
+          "teacher_2",
+          "teacher_4",
+          "teacher_5",
+          "teacher_6",
+          "teacher_7",
+          "teacher_8",
+          "teacher_9"
+        ],
+        "Session": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Grader": [
+          "1",
+          "1&2",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9&10"
+        ],
+        "Year": [
+          9,
+          10,
+          11
+        ]
+      },
+      "r_squared": 0.38943058448719625,
+      "adjusted_r_squared": 0.38205079062746095,
+      "outcome_scale": "0 to 1",
+      "GPA_scale": "previous GPA normalized 0 to 1",
+      "covariance_method": "(X'X)^-1 sum_g [(X_g'u_g)(X_g'u_g)'] (X'X)^-1 * G/(G-1) * (N-1)/(N-K)",
+      "inference": "Report t(G-1) CI/p separately from the original stargazer default standard-normal p (se supplied, p.auto=TRUE)."
+    },
+    {
+      "outcome": "Part3Tot",
+      "observations": 2848,
+      "clusters": 44,
+      "parameters": 35,
+      "rank": 35,
+      "residual_df": 2813,
+      "cluster_t_df": 43,
+      "small_sample_multiplier": 1.0356236410684614,
+      "HC1_df_factor": 1.012086740135087,
+      "cluster_factor": 1.0232558139534884,
+      "formula": "Part3Tot ~ GPTBase + GPTTutor + gpa_prev + factor(teacher) + factor(Session) + factor(Grader) + factor(Year)",
+      "factor_levels": {
+        "teacher": [
+          "teacher_1",
+          "teacher_10",
+          "teacher_11",
+          "teacher_12",
+          "teacher_13",
+          "teacher_14",
+          "teacher_15",
+          "teacher_16",
+          "teacher_17",
+          "teacher_18",
+          "teacher_19",
+          "teacher_2",
+          "teacher_4",
+          "teacher_5",
+          "teacher_6",
+          "teacher_7",
+          "teacher_8",
+          "teacher_9"
+        ],
+        "Session": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Grader": [
+          "1",
+          "1&2",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9&10"
+        ],
+        "Year": [
+          9,
+          10,
+          11
+        ]
+      },
+      "r_squared": 0.38603414361611144,
+      "adjusted_r_squared": 0.3786132978581832,
+      "outcome_scale": "0 to 1",
+      "GPA_scale": "previous GPA normalized 0 to 1",
+      "covariance_method": "(X'X)^-1 sum_g [(X_g'u_g)(X_g'u_g)'] (X'X)^-1 * G/(G-1) * (N-1)/(N-K)",
+      "inference": "Report t(G-1) CI/p separately from the original stargazer default standard-normal p (se supplied, p.auto=TRUE)."
+    }
+  ],
+  "GPT_label_audit": {
+    "problems": 57,
+    "responses_per_problem": 10,
+    "total_responses": 570,
+    "correct": 290,
+    "errors": 280,
+    "logical_errors": 237,
+    "arithmetic_errors": 43,
+    "label_mapping": {
+      "correct": "originally correct",
+      "logical": "originally erroneous logical solution",
+      "arithmetic": "originally erroneous arithmetic calculation"
+    },
+    "conditional_pair_definition": "Choose an ordered pair of two DISTINCT responses from the SAME problem; pool all 57*10*9 equally weighted ordered pairs. Response columns are repeated independent queries, without temporal ordering.",
+    "ordered_pairs_total": 5130,
+    "error_given_error_numerator": 1826,
+    "error_given_error_denominator": 2520,
+    "error_given_error": 0.7246031746031746,
+    "error_given_correct_numerator": 694,
+    "error_given_correct_denominator": 2610,
+    "error_given_correct": 0.26590038314176245,
+    "temporal_causal_interpretation": false,
+    "recoding": "Released labels used unchanged; no new GPT calls and no fresh blinded human recoding."
+  },
+  "independent_covariance_checks": [
+    {
+      "check": "statsmodels_cluster_covariance_match",
+      "outcome": "Part2Tot",
+      "max_abs_difference": 2.1376130032724205e-15,
+      "passed": true
+    },
+    {
+      "check": "statsmodels_cluster_covariance_match",
+      "outcome": "Part3Tot",
+      "max_abs_difference": 1.0894063429134349e-15,
+      "passed": true
+    }
+  ]
+}

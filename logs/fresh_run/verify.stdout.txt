@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "candidate_conditions": 324,
+  "verified_conditions": 270,
+  "infeasible_conditions": 54,
+  "verified_main_repetitions": 810000,
+  "verified_negative_control_repetitions": 3000,
+  "checks": [
+    "all saved repetition counts and unique repeat IDs",
+    "selected error/correct counts, realized and conditional accounting",
+    "rescue limited to originally wrong; harm limited to originally correct",
+    "all policy budgets, overhead, unique reviews, unused budget",
+    "all policy means, SD, MCSE, MC95 limits recomputed from repetitions",
+    "paired differences and paired MCSE recomputed from the same repetitions",
+    "independent finite-population random-policy mean and variance",
+    "infeasible IDs, sensitivity classification counts, negative-control ledgers"
+  ],
+  "limitation": "Response-ID uniqueness and permutation geometry are asserted inside simulation and boundary tests; aggregate saved ledgers do not contain per-response IDs.",
+  "mc_diagnostic_scope": "Fixed-label Monte Carlo diagnostics, not confidence in service efficacy; no seed changed based on these diagnostics",
+  "random_theory_diagnostics": [
+    {
+      "estimator": "conditional",
+      "conditions": 270,
+      "max_abs_z_mc": 3.5790033363478932,
+      "min_variance_ratio": 0.917991180813213,
+      "max_variance_ratio": 1.065399608322141,
+      "mean_variance_ratio": 0.999225752710418
+    },
+    {
+      "estimator": "realized",
+      "conditions": 270,
+      "max_abs_z_mc": 2.415536116503133,
+      "min_variance_ratio": 0.9236717972611356,
+      "max_variance_ratio": 1.0697653158496851,
+      "mean_variance_ratio": 1.0006133264967922
+    }
+  ],
+  "negative_control_random_theory": [
+    {
+      "condition_id": 10000,
+      "estimator": "realized",
+      "mean": 238.967,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.18403259138879507,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 34.37603634544849,
+      "variance_ratio": 1.0069631238259917
+    },
+    {
+      "condition_id": 10000,
+      "estimator": "conditional",
+      "mean": 238.94439999999997,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.03709366242408747,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.815073664554852,
+      "variance_ratio": 1.0313898686276193
+    }
+  ]
+}

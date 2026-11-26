@@ -1,0 +1,15 @@
+{
+  "name": "fresh_install",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "-r",
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\requirements.txt"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127",
+  "start_utc": "2026-11-26T23:44:59.746933+00:00",
+  "end_utc": "2026-11-26T23:46:03.178387+00:00",
+  "exit_code": 0
+}

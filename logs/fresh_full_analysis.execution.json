@@ -1,0 +1,11 @@
+{
+  "name": "fresh_full_analysis",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\scripts\\run_all.py"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127",
+  "start_utc": "2026-11-26T23:46:03.181387+00:00",
+  "end_utc": "2026-11-26T23:47:12.955836+00:00",
+  "exit_code": 0
+}

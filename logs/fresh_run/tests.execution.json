@@ -1,0 +1,14 @@
+{
+  "name": "tests",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository",
+  "start_utc": "2026-11-26T23:47:07.001840+00:00",
+  "end_utc": "2026-11-26T23:47:10.304838+00:00",
+  "exit_code": 0
+}

@@ -1,0 +1,6 @@
+Verified download: README.md (13907 bytes; SHA256 bfe28efc30e64d89e83665b22f671b725bd40a8106f389306912202ee1c5529c)
+Verified download: main_regressions/final_data.csv (470993 bytes; SHA256 430055b4633eaaf87879bb38eb4b1c9425b91e1d7f529029dc1883e33d91df0a)
+Verified download: main_regressions/gpt_answers_full.csv (730555 bytes; SHA256 728858e1009b8719dd325993badc56e8363085e429316cb0ed04eaefdae3820b)
+Verified download: main_regressions/main_analysis.R (4233 bytes; SHA256 cc4b648ab969789e5590983f7e4f8fdcf5d83916957716df8f8bbb29d1d5449c)
+Verified download: text_analysis/check_gpt_accuracy.py (2491 bytes; SHA256 96aeb6f2fab8a7ba9c9148730d8af17b7589da855333d731b989d41f0ba8b180)
+Verified download: evidence/education_llm_author.pdf (1150746 bytes; SHA256 3c480fab94d0b6e466741a181724eba2bb868015f1a16ab998894a3a61067b4a)

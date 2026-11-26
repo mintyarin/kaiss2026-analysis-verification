@@ -89,6 +89,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/render_report.ps1
 .\.venv\Scripts\python.exe scripts/verify_results.py --hash-root results --compare-hashes manifests/numerical_sha256.json --output logs/numerical_hash_check.json
 ```
 
+JSON까지 포함한 모든 핵심 결과의 동일성 검증:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/compare_core_results.py --reference manifests/all_core_sha256.json --output logs/core_hash_check.json
+```
+
+실제 공개 원격 커밋 `6918536f1c86cb934cb5444f01e3343ee989b89e`를 새 디렉터리에 clone하고 Python3.12.14 새 가상환경에서 원자료를 다시 내려받아 **전체 분석과25개 테스트를 재실행했다**. 270조건×3000반복 및 음성대조3000회가 모두 끝났으며 CSV/GZ21개와 JSON10개, 총31개 핵심 결과의 SHA-256이 전부 일치했다. `logs/fresh_validation.json`, `logs/fresh_core_comparison.json`, `logs/fresh_run/`에 실제 증거가 있다. 그 이후 커밋은 이 검증 증거·해시검사 도구·배포 파일 목록을 추가한다. 분석식·조건·시드·분석 소스와 수치 결과는 변경하지 않았다. 같은 Windows 컴퓨터의 별도 가상환경 검증이며 외부 연구실/다른 OS 검증은 아니다.
+
 ## 자료 권리와 해석 한계
 
 원 저장소 해당 커밋에 명시적 LICENSE가 없었다. 이 공개 패키지는 원 CSV·원 R코드·저자PDF를 재배포하지 않는다. 다운로드 코드는 원 출처에서 고정 바이트를 받는다. 학생 식별자·응답텍스트·사용자 원고원본·연락처·인증정보도 포함하지 않는다. 제3자 자료의 권리는 원 권리자에게 남는다.

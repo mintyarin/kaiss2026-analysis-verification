@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "repository": "https://github.com/mintyarin/kaiss2026-analysis-verification.git",
+  "cloned_commit": "6918536f1c86cb934cb5444f01e3343ee989b89e",
+  "start_utc": "2026-11-26T23:44:51.923939+00:00",
+  "end_utc": "2026-11-26T23:47:16.709833+00:00",
+  "fresh_python": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe",
+  "new_virtual_environment": true,
+  "source_downloaded_again": true,
+  "full_grid_repeated": true,
+  "valid_conditions": 270,
+  "repetitions_each": 3000,
+  "main_repetitions": 810000,
+  "negative_control_repetitions": 3000,
+  "numerical_comparison": {
+    "match": true,
+    "compared_files": 21,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "scope": "All analyses and all tests, actual public Git clone, new directory and venv on the same Windows host. Not an independent OS or external laboratory.",
+  "all_core_results_comparison": {
+    "checked_files": 31,
+    "status": "passed",
+    "missing": [],
+    "added": [],
+    "changed": []
+  }
+}

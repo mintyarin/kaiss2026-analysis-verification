@@ -1,0 +1,327 @@
+START fetch: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', 'scripts/fetch_sources.py', '--output', 'data/source']
+Verified download: README.md (13907 bytes; SHA256 bfe28efc30e64d89e83665b22f671b725bd40a8106f389306912202ee1c5529c)
+Verified download: main_regressions/final_data.csv (470993 bytes; SHA256 430055b4633eaaf87879bb38eb4b1c9425b91e1d7f529029dc1883e33d91df0a)
+Verified download: main_regressions/gpt_answers_full.csv (730555 bytes; SHA256 728858e1009b8719dd325993badc56e8363085e429316cb0ed04eaefdae3820b)
+Verified download: main_regressions/main_analysis.R (4233 bytes; SHA256 cc4b648ab969789e5590983f7e4f8fdcf5d83916957716df8f8bbb29d1d5449c)
+Verified download: text_analysis/check_gpt_accuracy.py (2491 bytes; SHA256 96aeb6f2fab8a7ba9c9148730d8af17b7589da855333d731b989d41f0ba8b180)
+Verified download: evidence/education_llm_author.pdf (1150746 bytes; SHA256 3c480fab94d0b6e466741a181724eba2bb868015f1a16ab998894a3a61067b4a)
+
+END fetch: exit=0
+START regression: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', 'scripts/regression.py', '--source', 'data/source', '--output', 'results/regression']
+er_15",
+          "teacher_16",
+          "teacher_17",
+          "teacher_18",
+          "teacher_19",
+          "teacher_2",
+          "teacher_4",
+          "teacher_5",
+          "teacher_6",
+          "teacher_7",
+          "teacher_8",
+          "teacher_9"
+        ],
+        "Session": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Grader": [
+          "1",
+          "1&2",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9&10"
+        ],
+        "Year": [
+          9,
+          10,
+          11
+        ]
+      },
+      "r_squared": 0.38603414361611144,
+      "adjusted_r_squared": 0.3786132978581832,
+      "outcome_scale": "0 to 1",
+      "GPA_scale": "previous GPA normalized 0 to 1",
+      "covariance_method": "(X'X)^-1 sum_g [(X_g'u_g)(X_g'u_g)'] (X'X)^-1 * G/(G-1) * (N-1)/(N-K)",
+      "inference": "Report t(G-1) CI/p separately from the original stargazer default standard-normal p (se supplied, p.auto=TRUE)."
+    }
+  ],
+  "GPT_label_audit": {
+    "problems": 57,
+    "responses_per_problem": 10,
+    "total_responses": 570,
+    "correct": 290,
+    "errors": 280,
+    "logical_errors": 237,
+    "arithmetic_errors": 43,
+    "label_mapping": {
+      "correct": "originally correct",
+      "logical": "originally erroneous logical solution",
+      "arithmetic": "originally erroneous arithmetic calculation"
+    },
+    "conditional_pair_definition": "Choose an ordered pair of two DISTINCT responses from the SAME problem; pool all 57*10*9 equally weighted ordered pairs. Response columns are repeated independent queries, without temporal ordering.",
+    "ordered_pairs_total": 5130,
+    "error_given_error_numerator": 1826,
+    "error_given_error_denominator": 2520,
+    "error_given_error": 0.7246031746031746,
+    "error_given_correct_numerator": 694,
+    "error_given_correct_denominator": 2610,
+    "error_given_correct": 0.26590038314176245,
+    "temporal_causal_interpretation": false,
+    "recoding": "Released labels used unchanged; no new GPT calls and no fresh blinded human recoding."
+  },
+  "independent_covariance_checks": [
+    {
+      "check": "statsmodels_cluster_covariance_match",
+      "outcome": "Part2Tot",
+      "max_abs_difference": 2.1376130032724205e-15,
+      "passed": true
+    },
+    {
+      "check": "statsmodels_cluster_covariance_match",
+      "outcome": "Part3Tot",
+      "max_abs_difference": 1.0894063429134349e-15,
+      "passed": true
+    }
+  ]
+}
+
+END regression: exit=0
+START model: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', 'scripts/model.py', '--output', 'results/model']
+{
+  "scope": "Mathematical verification, fixed hypothetical parameters",
+  "p": 0.1,
+  "q": 0.8,
+  "h": 0.1,
+  "positive_crossover_fraction_exact": "231/1300",
+  "positive_crossover_capacity": 0.1776923076923077,
+  "positive_crossover_slots_per_1000": 177.6923076923077,
+  "positive_crossover_residual_rate": 0.0538,
+  "first_integer_slot_B_better_per_1000": 178,
+  "crossover_regime": "A unconstrained; B capacity-constrained",
+  "zero_capacity_is_also_equality": true,
+  "checks": {
+    "probability_capacity_cases": 1458,
+    "precision_equivalence_cases": 684,
+    "finite_population": {
+      "population_size": 8,
+      "initial_errors": 3,
+      "alerts": 4,
+      "checks": [
+        {
+          "budget": 0,
+          "subsets": 1,
+          "enumerated": 0.375,
+          "formula": 0.375
+        },
+        {
+          "budget": 1,
+          "subsets": 4,
+          "enumerated": 0.33125000000000004,
+          "formula": 0.33125
+        },
+        {
+          "budget": 2,
+          "subsets": 6,
+          "enumerated": 0.28750000000000003,
+          "formula": 0.28750000000000003
+        },
+        {
+          "budget": 3,
+          "subsets": 4,
+          "enumerated": 0.24375000000000002,
+          "formula": 0.24374999999999997
+        },
+        {
+          "budget": 4,
+          "subsets": 1,
+          "enumerated": 0.19999999999999998,
+          "formula": 0.19999999999999998
+        },
+        {
+          "budget": 6,
+          "subsets": 1,
+          "enumerated": 0.19999999999999998,
+          "formula": 0.19999999999999998
+        }
+      ]
+    }
+  }
+}
+
+END model: exit=0
+START replay: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', 'scripts/replay.py', '--source', 'data/source/main_regressions/gpt_answers_full.csv', '--output', 'results/replay', '--config', 'config/replay_config.json']
+: 3000 repeats completed
+condition 268: 3000 repeats completed
+condition 269: 3000 repeats completed
+condition 270: 3000 repeats completed
+condition 271: 3000 repeats completed
+condition 272: 3000 repeats completed
+condition 273: 3000 repeats completed
+condition 274: 3000 repeats completed
+condition 275: 3000 repeats completed
+condition 276: 3000 repeats completed
+condition 277: 3000 repeats completed
+condition 278: 3000 repeats completed
+condition 279: 3000 repeats completed
+condition 280: 3000 repeats completed
+condition 281: 3000 repeats completed
+condition 282: 3000 repeats completed
+condition 283: 3000 repeats completed
+condition 284: 3000 repeats completed
+condition 285: 3000 repeats completed
+condition 286: 3000 repeats completed
+condition 287: 3000 repeats completed
+condition 288: 3000 repeats completed
+condition 289: 3000 repeats completed
+condition 290: 3000 repeats completed
+condition 291: 3000 repeats completed
+condition 292: 3000 repeats completed
+condition 293: 3000 repeats completed
+condition 294: 3000 repeats completed
+condition 295: 3000 repeats completed
+condition 296: 3000 repeats completed
+condition 297: 3000 repeats completed
+condition 298: 3000 repeats completed
+condition 299: 3000 repeats completed
+condition 300: 3000 repeats completed
+condition 301: 3000 repeats completed
+condition 302: 3000 repeats completed
+condition 303: 3000 repeats completed
+condition 304: 3000 repeats completed
+condition 305: 3000 repeats completed
+condition 306: 3000 repeats completed
+condition 307: 3000 repeats completed
+condition 308: 3000 repeats completed
+condition 309: 3000 repeats completed
+condition 310: 3000 repeats completed
+condition 311: 3000 repeats completed
+condition 312: 3000 repeats completed
+condition 313: 3000 repeats completed
+condition 314: 3000 repeats completed
+condition 315: 3000 repeats completed
+condition 316: 3000 repeats completed
+condition 317: 3000 repeats completed
+condition 318: 3000 repeats completed
+condition 319: 3000 repeats completed
+condition 320: 3000 repeats completed
+condition 321: 3000 repeats completed
+condition 322: 3000 repeats completed
+condition 323: 3000 repeats completed
+{
+  "mode": "full",
+  "master_seed": 20261127,
+  "repetitions": 3000,
+  "config_sha256": "0cfe61e297d070341496445a608a0c95b0b567a108ec0aefffcc0b9115316fe2",
+  "candidate_conditions": 324,
+  "feasible_conditions": 270,
+  "infeasible_conditions": 54,
+  "negative_control_repetitions": 3000,
+  "numpy_version": "2.2.6",
+  "pandas_version": "2.2.3"
+}
+
+END replay: exit=0
+START independent: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', 'scripts/independent_replay_audit.py', '--source', 'data/source/main_regressions/gpt_answers_full.csv', '--replay-output', 'results/replay', '--config', 'config/replay_config.json', '--output', 'results/independent']
+{
+  "method": "Fraction DP probability and unnormalised high-pool first moment",
+  "scope": "S120/300 k1 e0/1 q.8 h.1 mislabel0 only",
+  "source_errors": 280,
+  "source_responses": 570,
+  "baseline_conditions": 4,
+  "comparisons": 16,
+  "cross_policy_tie_mean_equivalence": true,
+  "cross_policy_tie_variance_equivalence_claimed": false,
+  "adaptation_note": "Moment-DP idea reviewed from preserved 20261125 independent audit; newly written Fraction implementation and question-exhaustion enumeration",
+  "max_abs_residual_deviation_in_mcse": 1.6115082261063105
+}
+
+END independent: exit=0
+START verify: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', 'scripts/verify_results.py']
+{
+  "status": "passed",
+  "candidate_conditions": 324,
+  "verified_conditions": 270,
+  "infeasible_conditions": 54,
+  "verified_main_repetitions": 810000,
+  "verified_negative_control_repetitions": 3000,
+  "checks": [
+    "all saved repetition counts and unique repeat IDs",
+    "selected error/correct counts, realized and conditional accounting",
+    "rescue limited to originally wrong; harm limited to originally correct",
+    "all policy budgets, overhead, unique reviews, unused budget",
+    "all policy means, SD, MCSE, MC95 limits recomputed from repetitions",
+    "paired differences and paired MCSE recomputed from the same repetitions",
+    "independent finite-population random-policy mean and variance",
+    "infeasible IDs, sensitivity classification counts, negative-control ledgers"
+  ],
+  "limitation": "Response-ID uniqueness and permutation geometry are asserted inside simulation and boundary tests; aggregate saved ledgers do not contain per-response IDs.",
+  "mc_diagnostic_scope": "Fixed-label Monte Carlo diagnostics, not confidence in service efficacy; no seed changed based on these diagnostics",
+  "random_theory_diagnostics": [
+    {
+      "estimator": "conditional",
+      "conditions": 270,
+      "max_abs_z_mc": 3.5790033363478932,
+      "min_variance_ratio": 0.917991180813213,
+      "max_variance_ratio": 1.065399608322141,
+      "mean_variance_ratio": 0.999225752710418
+    },
+    {
+      "estimator": "realized",
+      "conditions": 270,
+      "max_abs_z_mc": 2.415536116503133,
+      "min_variance_ratio": 0.9236717972611356,
+      "max_variance_ratio": 1.0697653158496851,
+      "mean_variance_ratio": 1.0006133264967922
+    }
+  ],
+  "negative_control_random_theory": [
+    {
+      "condition_id": 10000,
+      "estimator": "realized",
+      "mean": 238.967,
+      "theory_mean": 238.94736842105263,
+      "z_mc": 0.18403259138879507,
+      "theory_variance": 34.13832694769947,
+      "empirical_variance": 34.37603634544849,
+      "variance_ratio": 1.0069631238259917
+    },
+    {
+      "condition_id": 10000,
+      "estimator": "conditional",
+      "mean": 238.94439999999997,
+      "theory_mean": 238.94736842105263,
+      "z_mc": -0.03709366242408747,
+      "theory_variance": 19.21201115822579,
+      "empirical_variance": 19.815073664554852,
+      "variance_ratio": 1.0313898686276193
+    }
+  ]
+}
+
+END verify: exit=0
+START tests: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', '-m', 'pytest', '-q', 'tests']
+.........................                                                [100%]
+25 passed in 2.80s
+
+END tests: exit=0
+START report: ['C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository\\.venv\\Scripts\\python.exe', 'scripts/build_report.py']
+{
+  "report_docx": "docs\\2026-11-27_KAISS2026_분석검증보고서_v01.docx",
+  "comparison_rows": 39,
+  "baseline_table_rows": 4,
+  "figures": [
+    "replay_baseline",
+    "replay_sensitivity"
+  ]
+}
+
+END report: exit=0
+Completed requested stages.

@@ -1,0 +1,13 @@
+{
+  "name": "fresh_clone",
+  "command": [
+    "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd\\git.exe",
+    "clone",
+    "https://github.com/mintyarin/kaiss2026-analysis-verification.git",
+    "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127\\fresh_validation\\repository"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Documents\\업무봇\\workstreams\\kaiss2026_verification_20261127",
+  "start_utc": "2026-11-26T23:44:51.923939+00:00",
+  "end_utc": "2026-11-26T23:44:53.406438+00:00",
+  "exit_code": 0
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "Mathematical verification, fixed hypothetical parameters",
+  "p": 0.1,
+  "q": 0.8,
+  "h": 0.1,
+  "positive_crossover_fraction_exact": "231/1300",
+  "positive_crossover_capacity": 0.1776923076923077,
+  "positive_crossover_slots_per_1000": 177.6923076923077,
+  "positive_crossover_residual_rate": 0.0538,
+  "first_integer_slot_B_better_per_1000": 178,
+  "crossover_regime": "A unconstrained; B capacity-constrained",
+  "zero_capacity_is_also_equality": true,
+  "checks": {
+    "probability_capacity_cases": 1458,
+    "precision_equivalence_cases": 684,
+    "finite_population": {
+      "population_size": 8,
+      "initial_errors": 3,
+      "alerts": 4,
+      "checks": [
+        {
+          "budget": 0,
+          "subsets": 1,
+          "enumerated": 0.375,
+          "formula": 0.375
+        },
+        {
+          "budget": 1,
+          "subsets": 4,
+          "enumerated": 0.33125000000000004,
+          "formula": 0.33125
+        },
+        {
+          "budget": 2,
+          "subsets": 6,
+          "enumerated": 0.28750000000000003,
+          "formula": 0.28750000000000003
+        },
+        {
+          "budget": 3,
+          "subsets": 4,
+          "enumerated": 0.24375000000000002,
+          "formula": 0.24374999999999997
+        },
+        {
+          "budget": 4,
+          "subsets": 1,
+          "enumerated": 0.19999999999999998,
+          "formula": 0.19999999999999998
+        },
+        {
+          "budget": 6,
+          "subsets": 1,
+          "enumerated": 0.19999999999999998,
+          "formula": 0.19999999999999998
+        }
+      ]
+    }
+  }
+}
