@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "verified_utc": "2026-11-29T07:05:57.162146+00:00",
+  "base_commit": "99871d49e4f9333bf29cb8b9fc2774eb9330d1fc",
+  "scope": "Reader-facing documentation, report generation and PDF rendering",
+  "protected_tracked_files_checked": 142,
+  "protected_changed": [],
+  "core_results": {
+    "checked_files": 31,
+    "status": "passed",
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "tests": {
+    "command": ".venv/Scripts/python.exe -m pytest -q tests",
+    "passed": 25,
+    "log": "logs/editorial_tests_20261129.txt",
+    "collection_note": "An initial unscoped pytest invocation also collected ignored validation checkouts and failed at collection. Scoping collection to tests/ resolved the module-name collision."
+  },
+  "report": {
+    "pages": 8,
+    "pdf_sha256": "a2c99b8ab8408a183fd1849270ecd9f2e2e2668f25d4ddaf9a55f594daa81056",
+    "docx_sha256": "93ba96f09e0d38861153073832a243f2f9a610e9b2acdcd12055ec4d1a3a9db7",
+    "engine": "Microsoft Word 16.0",
+    "render_record": "logs/report_render_v02.json",
+    "visual_review": "AI-assisted inspection of all eight page images; pages 1-4 and 5-8 reviewed in separate agent roles. No external human peer review.",
+    "visual_checks": {
+      "no_clipping": true,
+      "no_overlap": true,
+      "no_missing_glyphs": true,
+      "tables_and_formulas_readable": true,
+      "no_blank_or_orphan_pages": true
+    },
+    "renderer_fallback": "The bundled render_docx.py could not find soffice.exe. Native Word PDF export and bundled Poppler page rendering were used."
+  },
+  "relative_markdown_links": "passed",
+  "python_syntax": "passed",
+  "note": "2026-11-27-v01 release and pre-execution records are preserved. The report-only command reads existing outputs; no analysis was rerun for this editorial revision."
+}
